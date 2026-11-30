@@ -26,8 +26,8 @@ jobs:
               "bug": "d73a4a", "idea": "a2eeef", "question": "d876e3", "needs-log": "fbca04",
               "fabric": "dbab79", "neoforge": "f29513", "forge": "1d76db",
               "mc-26.x": "0e8a16", "mc-1.21.1": "5319e7", "mc-1.20.1": "b60205",
-              "area: making mods": "c5def5", "area: art & sounds": "c5def5", "area: testing in game": "c5def5",
-              "area: big project": "c5def5", "area: discover": "c5def5", "area: my mods": "c5def5",
+              "area: making mods": "c5def5", "area: studios": "c5def5", "area: jar editor": "c5def5",
+              "area: modpacks": "c5def5", "area: launcher": "c5def5", "area: testing in game": "c5def5",
               "area: setup & settings": "c5def5", "area: installer & updates": "c5def5",
             };
             async function ensure(name) {
@@ -58,9 +58,18 @@ jobs:
 
             const area = find("where did it happen").toLowerCase();
             const areas = [
-              ["making a mod", "area: making mods"], ["art", "area: art & sounds"], ["testing", "area: testing in game"],
-              ["big project", "area: big project"], ["discover", "area: discover"], ["my mods", "area: my mods"],
-              ["setup", "area: setup & settings"], ["installer", "area: installer & updates"],
+              ["making a mod", "area: making mods"],
+              ["visual studios", "area: studios"],
+              ["studio", "area: studios"],
+              [".jar", "area: jar editor"],
+              ["quick tweaks", "area: jar editor"],
+              ["modpacks", "area: modpacks"],
+              ["discover", "area: modpacks"],
+              ["launcher", "area: launcher"],
+              ["microsoft", "area: launcher"],
+              ["testing", "area: testing in game"],
+              ["setup", "area: setup & settings"],
+              ["installer", "area: installer & updates"],
             ];
             for (const [k, l] of areas) if (area.includes(k)) { labels.add(l); break; }
 

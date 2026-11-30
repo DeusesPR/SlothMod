@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Questions and help
+  - name: Suggest an idea or improvement
+    url: https://github.com/DeusesPR/SlothMod/discussions/new?category=ideas
+    about: Share feature requests or mod ideas in Discussions so everyone can vote on them.
+  - name: Questions, help & show-and-tell
     url: https://github.com/DeusesPR/SlothMod/discussions
-    about: Ask how something works or share what you made. (Enable Discussions in the repository settings.)
+    about: Ask how something works or show off mods, worlds, and modpacks you built.
   - name: Report a security problem
     url: https://github.com/DeusesPR/SlothMod/security/advisories/new
-    about: Please report security problems privately, not in a public issue.
+    about: Please report security vulnerabilities privately, not in a public issue.

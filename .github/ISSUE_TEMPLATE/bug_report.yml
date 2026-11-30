@@ -17,8 +17,8 @@ body:
     id: app-version
     attributes:
       label: SlothMod version
-      description: Shown in Settings, or in the installer file name (for example 1.0.0).
-      placeholder: "1.0.0"
+      description: Shown in Settings, or in the installer file name (for example 1.2.0).
+      placeholder: "1.2.0"
     validations:
       required: true
   - type: input
@@ -43,11 +43,11 @@ body:
       label: Where did it happen?
       options:
         - Making a mod (chat, plan, build)
-        - Art picker or sounds
+        - Visual Studios (World, Build, Colony, Brain, Game, Theme)
+        - Editing a .jar mod (Quick Tweaks, textures, recipes)
+        - Discover or Modpacks
+        - Built-in Launcher or Microsoft sign-in
         - Testing in Minecraft
-        - Big project mode
-        - Discover (Modrinth)
-        - My Mods, profiles or Play
         - Setup, Settings or health check
         - Installer or updates
         - Something else
