@@ -39,7 +39,7 @@ Try the live interactive demo, 3D model spinner & synthesized music at **[slothm
 
 ## Quick start
 
-- **Install:** Run [`SlothMod_1.2.0_x64-setup.exe`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.2.0_x64-setup.exe) on 64-bit Windows 10/11 — Java sets up automatically *(if Windows SmartScreen asks, click **More info -> Run anyway**)*.
+- **Install:** Run [`SlothMod_1.3.0_x64-setup.exe`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.3.0_x64-setup.exe) on 64-bit Windows 10/11 — Java sets up automatically *(if Windows SmartScreen asks, click **More info -> Run anyway**)*.
 - **Minecraft:** Java Edition `26.3`, `1.21.1` & `1.20.1` (`Fabric`, `NeoForge`, `Forge`), plus `.jar` tweaks & packs across `1.12.2`–`26.3`.
 - **Cost:** `$0` offline visual studios & free local AI (Ollama / LM Studio), or bring your own optional cloud AI key.
 
@@ -55,7 +55,7 @@ Try the live interactive demo, 3D model spinner & synthesized music at **[slothm
 
 ## Feedback & links
 
-[What's new in 1.2](CHANGELOG.md) · [Report a bug](https://github.com/DeusesPR/SlothMod/issues/new?template=bug_report.yml) · [Suggest an idea](https://github.com/DeusesPR/SlothMod/discussions/new?category=ideas) · [Discussions](https://github.com/DeusesPR/SlothMod/discussions) · [Support SlothMod](https://buymeacoffee.com/SlothMod)
+[What's new in 1.3](CHANGELOG.md) · [Report a bug](https://github.com/DeusesPR/SlothMod/issues/new?template=bug_report.yml) · [Suggest an idea](https://github.com/DeusesPR/SlothMod/discussions/new?category=ideas) · [Discussions](https://github.com/DeusesPR/SlothMod/discussions) · [Support SlothMod](https://buymeacoffee.com/SlothMod)
 
 [PRIVACY.md](PRIVACY.md) · [SECURITY.md](SECURITY.md) · [DISCLAIMER.md](DISCLAIMER.md) · [LICENSE](LICENSE) · [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)
 

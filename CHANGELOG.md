@@ -2,6 +2,17 @@
 
 All notable changes to **SlothMod** are listed here ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/), [Semantic Versioning](https://semver.org/)).
 
+## 1.3.0 - 2026-11-30
+
+Instant live game sync, visual modpack config tweaking, combat vehicles, `$0` cross-version porting, and broader `.jar` mod support.
+
+- **Live Game Link (No `F3+T`):** Painted textures and model tweaks update right inside your open Minecraft world, with 1-click **Give in Game** and **Spawn in Game**.
+- **Visual Mod Config Tweaker:** Tune modpack config files with sliders, switches, search, and 1-click reset right from your library — no text editors needed.
+- **Combat Vehicles & `$0` Starters:** Build rideable cars, flyable airplanes, and armored tanks with HUD gauges, turbo boost, contrails, and onboard weapons across all six targets.
+- **All-6-Target `$0` Porting:** Switch or downgrade your Studio mods across Fabric, NeoForge, and Forge (`26.3`, `1.21.1`, `1.20.1`) offline with safe **Test / Undo / Keep** staging.
+- **Instant Mod Cache Reuse:** Reuses verified mods already installed by other launchers on your PC so popular modpacks install without re-downloading.
+- **1,163-Mod `.jar` Compatibility Sweep:** Improved texture, recipe, icon, version, and 3D creature recognition across over a thousand real-world Fabric, NeoForge, and Forge mods.
+
 ## 1.2.0 - 2026-11-30
 
 Faster `.jar` editing, a built-in Minecraft launcher, universal drag-and-drop, and a calmer workspace; existing `1.0` and `1.1` mods keep their original art and layouts.
