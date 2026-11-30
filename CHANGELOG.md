@@ -2,6 +2,16 @@
 
 All notable changes to **SlothMod** are listed here ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/), [Semantic Versioning](https://semver.org/)).
 
+## 1.4.0 - 2026-11-30
+
+Full native Linux and Steam Deck support with signed `.AppImage` and `.deb` installers, automatic updates, and cross-platform launcher & display parity.
+
+- **Native Linux & Steam Deck Installers:** Official 64-bit `.AppImage` (any Linux distro & Steam Deck Desktop Mode) and `.deb` (Ubuntu, Debian, Linux Mint, Pop!_OS) packages with built-in signed auto-updates.
+- **Linux Minecraft Launcher & Mod Reuse:** Launch Vanilla, Fabric, Quilt, NeoForge, and Forge straight from SlothMod on Linux with automatic Java setup and read-only mod reuse from existing Prism, Modrinth, and Flatpak launcher caches.
+- **Display, Audio & GPU Compatibility:** Plays smoothly across X11 and Wayland desktops, PipeWire and PulseAudio sound, and Nvidia, AMD, and Intel graphics — including crisp 3D studio previews.
+- **Linux Keyring & Session Fallback:** Stores API keys and optional Microsoft sign-in tokens in your Linux OS keyring, falling back cleanly to a RAM-only session on minimal setups with zero plaintext key files.
+- **Steam Deck `1280×800` Auto-Fit:** Automatically fits the main window and dialogs cleanly to `1280×800` displays with zero clipped modals or horizontal overflow.
+
 ## 1.3.0 - 2026-11-30
 
 Instant live game sync, visual modpack config tweaking, combat vehicles, `$0` cross-version porting, and broader `.jar` mod support.

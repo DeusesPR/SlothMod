@@ -239,7 +239,18 @@ if('IntersectionObserver' in win){
   },{threshold:.25});
   SECS.forEach(function(s){var el=doc.getElementById(s[0]);if(el){el._adv=s;advIo.observe(el)}});
 }
-var dl=$('#dl');if(dl)dl.addEventListener('click',function(){toast('download','Ready to Mod!','ico-chest.png')});
+var ua=(navigator.userAgent||''),plat=(navigator.platform||'');
+var isLinux=(/linux|x11/i.test(plat)||/linux|steam deck|steamos/i.test(ua))&&!/android/i.test(ua);
+var dl=$('#dl'),dlLin=$('#dl-linux'),navDl=$('#nav-dl'),chestWin=$('#chest-dl-win'),chestLin=$('#chest-dl-linux'),winWarn=$('#winwarning');
+if(isLinux&&dlLin){
+  dlLin.classList.add('go');
+  if(dl){dl.classList.remove('go');if(dlLin.parentNode===dl.parentNode)dl.parentNode.insertBefore(dlLin,dl)}
+  if(navDl&&dlLin.getAttribute('href'))navDl.setAttribute('href',dlLin.getAttribute('href'));
+  if(chestLin){chestLin.classList.add('go');if(chestWin)chestWin.classList.remove('go')}
+  if(winWarn)winWarn.hidden=true;
+}
+if(dl)dl.addEventListener('click',function(){toast('download','Ready to Mod!','ico-chest.png')});
+if(dlLin)dlLin.addEventListener('click',function(){toast('download','Ready to Mod!','ico-chest.png')});
 
 /* ---------- 8. XP Scroll Meter ---------- */
 var xp=$('#xp'),fill=$('#xp-fill'),lab=$('#xp-lab'),maxed=false,flash=false,tick=false;

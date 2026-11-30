@@ -63,5 +63,5 @@ body:
   - type: input
     id: windows
     attributes:
-      label: Windows version
-      placeholder: "Windows 11 23H2"
+      label: Operating system (Windows or Linux)
+      placeholder: "Windows 11 24H2, Ubuntu 24.04, SteamOS 3.6"
