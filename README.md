@@ -12,7 +12,7 @@
 
 [Website](https://slothmod.com/) · [Screenshots](#screenshots) · [Install](#quick-start) · [Discussions](https://github.com/DeusesPR/SlothMod/discussions)
 
-<img src="docs/media/showcase-hero.webp" alt="3D previews made in SlothMod" width="100%">
+<img src="docs/media/showcase-hero.webp" alt="Spinning 3D models built in SlothMod: Sunfire Greatsword, Ion Plasma Blaster, winged Ember Dragon, Glowing Crystal Cluster, and Emerald Sky Biplane" width="100%">
 
 </div>
 

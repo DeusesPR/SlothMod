@@ -892,12 +892,12 @@ footer .legal{font-size:.82rem;color:var(--muted)}
         <div class="tabs" role="group" aria-label="Art category">
           <button class="tab" type="button" data-tab="weapons" aria-pressed="true">Blades &amp; Staves</button>
           <button class="tab" type="button" data-tab="ranged" aria-pressed="false">3D Blasters &amp; Bows</button>
-          <button class="tab" type="button" data-tab="mobs" aria-pressed="false">Creatures</button>
-          <button class="tab" type="button" data-tab="blocks" aria-pressed="false">Blocks</button>
+          <button class="tab" type="button" data-tab="mobs" aria-pressed="false">Creatures &amp; Rides</button>
+          <button class="tab" type="button" data-tab="blocks" aria-pressed="false">Blocks &amp; Props</button>
         </div>
         <canvas class="view" width="680" height="680" tabindex="0" role="img" aria-label="Spinning 3D weapon and creature models made by SlothMod."></canvas>
         <p class="nm" data-name aria-live="polite"></p>
-        <div class="picks" role="group" aria-label="Choose a 3D model or block">
+        <div class="picks" role="group" aria-label="Choose a 3D model or prop">
           <button class="slot" type="button" data-cat="weapons" data-kind="model3d" data-key="sunfire_greatsword" data-label="Sunfire Greatsword" aria-label="Sunfire Greatsword" aria-pressed="true"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
           <button class="slot" type="button" data-cat="weapons" data-kind="model3d" data-key="astral_staff" data-label="Astral Crystal Staff" aria-label="Astral Crystal Staff" aria-pressed="false"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
           <button class="slot" type="button" data-cat="weapons" data-kind="model3d" data-key="bloodmoon_katana" data-label="Bloodmoon Katana" aria-label="Bloodmoon Katana" aria-pressed="false"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
@@ -910,16 +910,18 @@ footer .legal{font-size:.82rem;color:var(--muted)}
           <button class="slot" type="button" data-cat="ranged" data-kind="model3d" data-key="gilded_revolver" data-label="Gilded Six-Shooter" aria-label="Gilded Six-Shooter" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
           <button class="slot" type="button" data-cat="ranged" data-kind="model3d" data-key="recurve_bow" data-label="Hunter's Recurve Bow" aria-label="Hunter's Recurve Bow" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
           <button class="slot" type="button" data-cat="ranged" data-kind="model3d" data-key="siege_crossbow" data-label="Loaded Siege Crossbow" aria-label="Loaded Siege Crossbow" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="fox" data-label="Woodland Fox" aria-label="Woodland Fox" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="bird" data-label="Azure Songbird" aria-label="Azure Songbird" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="ghoul" data-label="Crypt Ghoul" aria-label="Crypt Ghoul" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="slime" data-label="Emerald Slime" aria-label="Emerald Slime" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="blocks" data-kind="block" data-key="crystal" data-label="Arcane Crystal" aria-label="Arcane Crystal" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="blocks" data-kind="block" data-key="ruby_ore" data-label="Ruby Ore" aria-label="Ruby Ore" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="blocks" data-kind="block" data-key="magic" data-label="Runic Magic Block" aria-label="Runic Magic Block" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="blocks" data-kind="block" data-key="gold" data-label="Gilded Block" aria-label="Gilded Block" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="blocks" data-kind="block" data-key="brick" data-label="Masonry Bricks" aria-label="Masonry Bricks" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="blocks" data-kind="block" data-key="log" data-label="Timber Log" aria-label="Timber Log" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="ember_dragon" data-label="Ember Dragon" aria-label="Ember Dragon" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="iron_mech" data-label="Armored Mech Walker" aria-label="Armored Mech Walker" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="solar_phoenix" data-label="Solar Phoenix" aria-label="Solar Phoenix" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="runic_golem" data-label="Runic Crystal Golem" aria-label="Runic Crystal Golem" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="dire_wolf" data-label="Timber Dire Wolf" aria-label="Timber Dire Wolf" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="sky_biplane" data-label="Emerald Sky Biplane" aria-label="Emerald Sky Biplane" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="blocks" data-kind="prop" data-key="crystal_cluster" data-label="Glowing Crystal Cluster" aria-label="Glowing Crystal Cluster" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="blocks" data-kind="prop" data-key="lit_brazier" data-label="Lit Dragon Brazier" aria-label="Lit Dragon Brazier" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="blocks" data-kind="prop" data-key="royal_throne" data-label="Royal High-Back Throne" aria-label="Royal High-Back Throne" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="blocks" data-kind="prop" data-key="treasure_coffer" data-label="Open Treasure Coffer" aria-label="Open Treasure Coffer" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="blocks" data-kind="prop" data-key="altar_lectern" data-label="Sanctuary Codex Lectern" aria-label="Sanctuary Codex Lectern" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="blocks" data-kind="prop" data-key="globe_stand" data-label="Cartographer World Globe" aria-label="Cartographer World Globe" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
         </div>
         <button class="btn sm" type="button" data-spin>Stop spinning</button>
       </div>
