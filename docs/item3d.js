@@ -138,21 +138,48 @@ function boxesToMesh(m,skin,turnAngle,pad){
     else if(b.rotation&&b.pivot)rotPartQuads(q,start,b.pivot,b.rotation)});
   var out=fin(q);out.r*=pad||1.08;out.turn=turnAngle||0;return out}
 
-/* ---- drawing ---- */
+/* ---- drawing (per-pixel orthographic Z-buffer; zero bleed-through on thin/layered 3D parts) ---- */
+var isLE=new Uint8Array(new Uint32Array([1]).buffer)[0]===1,bufs={};
+function getBuf(g,W){
+  var b=bufs[W];
+  if(!b){var im=g.createImageData(W,W);b={im:im,u32:new Uint32Array(im.data.buffer),zb:new Float32Array(W*W)};bufs[W]=b}
+  return b}
+function packCol(r,g,b){return isLE?(0xff000000|(b<<16)|(g<<8)|r):((r<<24)|(g<<16)|(b<<8)|255)}
+function tri(u32,zb,W,ax,ay,az,bx,by,bz,cx,cy,cz,col){
+  var area=(bx-ax)*(cy-ay)-(by-ay)*(cx-ax);
+  if(area<0){var tx=bx,ty=by,tz=bz;bx=cx;by=cy;bz=cz;cx=tx;cy=ty;cz=tz;area=-area}
+  if(area<1e-5)return;
+  var x0=Math.max(0,Math.floor(Math.min(ax,bx,cx))),x1=Math.min(W-1,Math.floor(Math.max(ax,bx,cx)));
+  var y0=Math.max(0,Math.floor(Math.min(ay,by,cy))),y1=Math.min(W-1,Math.floor(Math.max(ay,by,cy)));
+  if(x0>x1||y0>y1)return;
+  var inv=1/area,eps=-area*1e-4;
+  var dw0x=by-cy,dw0y=cx-bx,dw1x=cy-ay,dw1y=ax-cx,dw2x=ay-by,dw2y=bx-ax;
+  var dzx=(dw0x*az+dw1x*bz+dw2x*cz)*inv,dzy=(dw0y*az+dw1y*bz+dw2y*cz)*inv;
+  var px0=x0+.5,py0=y0+.5;
+  var r0=(bx-px0)*(cy-py0)-(by-py0)*(cx-px0);
+  var r1=(cx-px0)*(ay-py0)-(cy-py0)*(ax-px0);
+  var r2=(ax-px0)*(by-py0)-(ay-py0)*(bx-px0);
+  var rz=(r0*az+r1*bz+r2*cz)*inv;
+  for(var y=y0;y<=y1;y++){
+    var w0=r0,w1=r1,w2=r2,z=rz,idx=y*W+x0;
+    for(var x=x0;x<=x1;x++,idx++){
+      if(w0>=eps&&w1>=eps&&w2>=eps&&z>zb[idx]){zb[idx]=z;u32[idx]=col}
+      w0+=dw0x;w1+=dw1x;w2+=dw2x;z+=dzx}
+    r0+=dw0y;r1+=dw1y;r2+=dw2y;rz+=dzy}}
 function rot(v,cy,sy,cp,sp){var x=v[0]*cy+v[2]*sy,z=-v[0]*sy+v[2]*cy,y=v[1]*cp-z*sp;z=v[1]*sp+z*cp;return[x,y,z]}
 function render(g,W,m,ya,pi){
-  var y=ya+(m.turn||0),cy=Math.cos(y),sy=Math.sin(y),cp=Math.cos(pi),sp=Math.sin(pi),sc=W/(2.04*m.r),list=[],i,j,q=m.q;
-  g.clearRect(0,0,W,W);
-  for(i=0;i<q.length;i++){var f=q[i],n=rot(f.n,cy,sy,cp,sp);if(n[2]<=0)continue;
-    var pts=[],zs=0;for(j=0;j<4;j++){var r=rot(f.p[j],cy,sy,cp,sp);pts.push(r);zs+=r[2]}
+  var y=ya+(m.turn||0),cy=Math.cos(y),sy=Math.sin(y),cp=Math.cos(pi),sp=Math.sin(pi),sc=W/(2.04*m.r),hw=W*.5,i,q=m.q;
+  var b=getBuf(g,W),u32=b.u32,zb=b.zb;
+  u32.fill(0);zb.fill(-1e9);
+  for(i=0;i<q.length;i++){
+    var f=q[i],n=rot(f.n,cy,sy,cp,sp);if(n[2]<=0)continue;
+    var p0=rot(f.p[0],cy,sy,cp,sp),p1=rot(f.p[1],cy,sy,cp,sp),p2=rot(f.p[2],cy,sy,cp,sp),p3=rot(f.p[3],cy,sy,cp,sp);
     var l=Math.max(0,n[0]*LIGHT[0]+n[1]*LIGHT[1]+n[2]*LIGHT[2]),sh=f.g?1.12:(.54+.58*l);
-    list.push({z:zs/4,pts:pts,c:f.c,s:sh})}
-  list.sort(function(a,b){return a.z-b.z});
-  g.lineJoin='round';g.lineWidth=1;
-  for(i=0;i<list.length;i++){var o=list[i],col='rgb('+Math.min(255,o.c[0]*o.s|0)+','+Math.min(255,o.c[1]*o.s|0)+','+Math.min(255,o.c[2]*o.s|0)+')';
-    g.fillStyle=col;g.strokeStyle=col;g.beginPath();
-    for(j=0;j<4;j++){var X=W/2+o.pts[j][0]*sc,Y=W/2-o.pts[j][1]*sc;j?g.lineTo(X,Y):g.moveTo(X,Y)}
-    g.closePath();g.fill();g.stroke()}}
+    var col=packCol(Math.min(255,f.c[0]*sh|0),Math.min(255,f.c[1]*sh|0),Math.min(255,f.c[2]*sh|0));
+    var x0=hw+p0[0]*sc,y0=hw-p0[1]*sc,x1=hw+p1[0]*sc,y1=hw-p1[1]*sc,x2=hw+p2[0]*sc,y2=hw-p2[1]*sc,x3=hw+p3[0]*sc,y3=hw-p3[1]*sc;
+    tri(u32,zb,W,x0,y0,p0[2],x1,y1,p1[2],x2,y2,p2[2],col);
+    tri(u32,zb,W,x0,y0,p0[2],x2,y2,p2[2],x3,y3,p3[2],col)}
+  g.putImageData(b.im,0,0)}
 function draw(){if(mesh)render(ctx,S,mesh,yaw,pitch);else ctx.clearRect(0,0,S,S)}
 function frame(t){
   if(spin&&!drag&&vis){yaw+=(t-last)*.00065}
