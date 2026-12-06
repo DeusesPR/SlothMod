@@ -2,6 +2,18 @@
 
 All notable changes to **SlothMod** are listed here ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/), [Semantic Versioning](https://semver.org/)).
 
+## 1.5.0 - 2026-12-06
+
+Sloth Director Mode, 1-click Local Dedicated Servers, `.slothsync` Co-op Packs, Mod Security Shield, World & Save Doctor, `$0` Multi-Mod Compatibility Bridge, Minecraft `26.4` support, and `-90%` faster startup.
+
+- **Sloth Director Mode (Live Multiplayer DM Cockpit):** Run live co-op encounters on any Vanilla, Fabric, or NeoForge modpack with a real-time Party Radar, custom bosses & bossbars, reversible structure drops, in-game NPC dialogue puppeteering, weather/time/chapter controls, 1-click Undo, and `$0` session datapack baking.
+- **1-Click Local Dedicated Server & `.slothsync` Co-op Sync:** Host a dedicated server straight from any profile (auto-stripping client-only mods with live console, RCON commands, and visual `server.properties`), and share zero-port-forwarding `.slothsync` delta bundles that sync mods and gameplay configs while keeping friends' personal keybinds, shaders, and waypoints untouched.
+- **Mod Security Shield & Active Pre-Launch Gate:** Pure-Rust bytecode malware scanner and SHA-512 integrity baseline that catches credential stealers and silent JAR tampering before Minecraft starts, with confirm-first reversible `.jar.disabled` quarantine.
+- **World & Save Doctor + Offline Keybind Conflict Resolver:** Diagnose damaged `level.dat` headers and corrupted Anvil `.mca` chunks with automatic backups and reversible `.sloth-quarantine/` repair, Quick Play straight into saved worlds, and resolve mod keybind clashes in `options.txt` before launching.
+- **Pack-Aware Studio Bridge (`$0`), Combat Timeline & Modrinth Gallery:** Autocomplete every installed modpack item, block, entity, and biome inside Studio pickers, build `$0` cross-mod compatibility datapacks, catch crafting grid & duplicate ore collisions, author FX/audio/hitbox tracks compiling to GeckoLib 4/5, and upload screenshots straight to Modrinth drafts.
+- **Launcher Powerhouse & Storage Optimization:** Sub-second Java Hot-Swap (plus optional 1-click JetBrains Runtime 21/25), Live Game Console with redacted log copy, Smart JVM/GC presets (G1GC, Generational ZGC, Low-RAM Compact Headers), Multi-Account Microsoft Switcher, Global `Ctrl+K` Command Palette, Screenshots Gallery, Datapacks support, Orphan Library Cleaner, Profile Snapshots, Interactive 50/50 Crash Bisector, Startup Performance Profiler, Direct Local Launcher Importer (Prism, MultiMC, Modrinth, CurseForge, ATLauncher), CurseForge Assisted Downloads Catcher, and read-only SHA-512 hardlink deduplication.
+- **Minecraft `26.4` ("Deep Freeze") & `-90%` Faster Startup:** Full MC `1.12.2`–`26.4` support, automatic Java4Shell (`CVE-2026-114938`) launch mitigation, refreshed late-2026 AI models & local `llama-server` detection, and lazy-loaded Studios cutting cold-boot JavaScript parse by ~90%.
+
 ## 1.4.0 - 2026-11-30
 
 Full native Linux and Steam Deck support with signed `.AppImage` and `.deb` installers, automatic updates, and cross-platform launcher & display parity.
