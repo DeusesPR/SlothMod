@@ -6,7 +6,7 @@
 
 <a href="https://github.com/DeusesPR/SlothMod/releases/latest"><img src="docs/img/readme/btn-download.png" alt="Download for Windows" width="260"></a>
 
-<p><a href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.5.0_amd64.AppImage"><b>Download for Linux (.AppImage)</b></a> · <a href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.5.0_amd64.deb">.deb (Ubuntu/Debian)</a></p>
+<p><a href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_amd64.AppImage"><b>Download for Linux (.AppImage)</b></a> · <a href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_amd64.deb">.deb (Ubuntu/Debian)</a></p>
 
 [![Release](https://img.shields.io/github/v/release/DeusesPR/SlothMod?label=release&color=2e7d22)](https://github.com/DeusesPR/SlothMod/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/DeusesPR/SlothMod/total?color=2e7d22)](https://github.com/DeusesPR/SlothMod/releases)
@@ -20,9 +20,9 @@
 
 ## What it does
 
-- **Edit any `.jar` mod** — Swap textures, 3D models, recipes, or stats in a couple of clicks, or build `$0` cross-mod compatibility bridges.
-- **Create new mods** — Build visually for `$0` offline (with GeckoLib 4/5 combat timelines & Modrinth gallery upload), or describe ideas in plain English.
-- **Play, protect & host modpacks** — Import packs from any launcher, scan mods with Security Shield, fix worlds & keybinds, host 1-click local servers, sync friends via `.slothsync`, and run live **Sloth Director Mode** encounters.
+- **Edit any `.jar` mod** — Swap textures, 3D models, recipes, or stats in a couple of clicks, add `$0` 3D shader depth maps, or build `$0` cross-mod compatibility bridges.
+- **Create new mods** — Build rideable 3D vehicles with cockpit HUDs, custom mobs, weapons, items, and gameplay rules visually for `$0` offline (with GeckoLib 4/5 combat timelines & Modrinth gallery upload), or describe ideas in plain English.
+- **Play, protect & host modpacks** — Import packs from any launcher, scan mods with Security Shield, fix worlds & keybinds, host 1-click local servers, auto-sync friends in 1 click via `.slothsync`, and run live **Sloth Director Mode** builds, bosses & radar tripwires.
 
 ## Screenshots
 
@@ -41,7 +41,7 @@ Try the live interactive demo, 3D model spinner & synthesized music at **[slothm
 
 ## Quick start
 
-- **Install:** **Windows 10/11 (64-bit):** run [`SlothMod_1.5.0_x64-setup.exe`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.5.0_x64-setup.exe) *(if SmartScreen asks, click **More info -> Run anyway**)*. **Linux & Steam Deck (x86_64):** install [`SlothMod_1.5.0_amd64.deb`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.5.0_amd64.deb) (Ubuntu/Debian) or run [`SlothMod_1.5.0_amd64.AppImage`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.5.0_amd64.AppImage) (`chmod +x`) — Java sets up automatically.
+- **Install:** **Windows 10/11 (64-bit):** run [`SlothMod_1.6.0_x64-setup.exe`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_x64-setup.exe) *(if SmartScreen asks, click **More info -> Run anyway**)*. **Linux & Steam Deck (x86_64):** install [`SlothMod_1.6.0_amd64.deb`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_amd64.deb) (Ubuntu/Debian) or run [`SlothMod_1.6.0_amd64.AppImage`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_amd64.AppImage) (`chmod +x`) — Java sets up automatically.
 - **Minecraft:** Java Edition `26.4`, `26.3`, `1.21.1` & `1.20.1` (`Fabric`, `NeoForge`, `Forge`), plus `.jar` tweaks & packs across `1.12.2`–`26.4`.
 - **Cost:** `$0` offline visual studios & free local AI (Ollama / LM Studio), or bring your own optional cloud AI key.
 
@@ -57,7 +57,7 @@ Try the live interactive demo, 3D model spinner & synthesized music at **[slothm
 
 ## Feedback & links
 
-[What's new in 1.5](CHANGELOG.md) · [Report a bug](https://github.com/DeusesPR/SlothMod/issues/new?template=bug_report.yml) · [Suggest an idea](https://github.com/DeusesPR/SlothMod/discussions/new?category=ideas) · [Discussions](https://github.com/DeusesPR/SlothMod/discussions) · [Support SlothMod](https://buymeacoffee.com/SlothMod)
+[What's new in 1.6](CHANGELOG.md) · [Report a bug](https://github.com/DeusesPR/SlothMod/issues/new?template=bug_report.yml) · [Suggest an idea](https://github.com/DeusesPR/SlothMod/discussions/new?category=ideas) · [Discussions](https://github.com/DeusesPR/SlothMod/discussions) · [Support SlothMod](https://buymeacoffee.com/SlothMod)
 
 [PRIVACY.md](PRIVACY.md) · [SECURITY.md](SECURITY.md) · [DISCLAIMER.md](DISCLAIMER.md) · [LICENSE](LICENSE) · [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)
 

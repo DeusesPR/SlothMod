@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'">
 <title>SlothMod — Make Real Minecraft Mods Visually or with Plain English</title>
-<meta name="description" content="Free Windows &amp; Linux desktop studio for Minecraft Java Edition: edit any .jar mod, build new mods visually for $0 offline or in plain English, and launch modpacks right inside SlothMod.">
+<meta name="description" content="Free Windows &amp; Linux Minecraft mod studio and launcher: $0 visual studios, .jar mod editor, Mod Security Shield, 1-click local servers, .slothsync co-op, and live Director Mode.">
 <meta name="theme-color" content="#14171f">
 <link rel="canonical" href="https://slothmod.com/">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SlothMod">
 <meta property="og:title" content="SlothMod — Make Real Minecraft Mods Visually or with Plain English">
-<meta property="og:description" content="Edit any .jar mod, build new mods visually for $0 offline or in plain English, and launch modpacks right inside SlothMod. Free for Windows 10/11 &amp; Linux (Steam Deck ready).">
+<meta property="og:description" content="Build mods in $0 visual studios or edit any .jar, launch safely with the Mod Security Shield, host 1-click local servers + .slothsync co-op, and run live sessions in Director Mode. Free for Windows &amp; Linux.">
 <meta property="og:url" content="https://slothmod.com/">
 <meta property="og:image" content="https://slothmod.com/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -22,13 +22,13 @@
 <meta property="og:image:alt" content="SlothMod pixel sloth and title above a hotbar of pixel-art items made by the studio.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SlothMod — Make Real Minecraft Mods Visually or with Plain English">
-<meta name="twitter:description" content="Edit any .jar mod, build new mods visually for $0 or in plain English, and launch modpacks right inside SlothMod. Free for Windows &amp; Linux.">
+<meta name="twitter:description" content="Build mods in $0 visual studios, launch safely with Mod Security Shield, host 1-click local servers + .slothsync co-op, and run live Director Mode. Free for Windows &amp; Linux.">
 <meta name="twitter:image" content="https://slothmod.com/img/og.png">
 <meta name="twitter:image:alt" content="SlothMod pixel sloth and title above a hotbar of pixel-art items made by the studio.">
 <meta property="og:locale" content="en_US">
 <meta name="color-scheme" content="dark">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SlothMod","applicationCategory":"GameApplication","applicationSubCategory":"Minecraft mod maker and mod manager","operatingSystem":"Windows 10, Windows 11, Linux (x86_64, Steam Deck)","softwareVersion":"1.5.0","description":"Free Windows and Linux desktop studio for Minecraft Java Edition (Fabric, NeoForge, Forge): edit any .jar mod, build new mods visually for $0 offline or in plain English, and launch modpacks right inside SlothMod.","url":"https://slothmod.com/","downloadUrl":"https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.5.0_x64-setup.exe","image":"https://slothmod.com/img/og.png","license":"https://github.com/DeusesPR/SlothMod/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SlothMod","applicationCategory":"GameApplication","applicationSubCategory":"Minecraft mod maker and mod manager","operatingSystem":"Windows 10, Windows 11, Linux (x86_64, Steam Deck)","softwareVersion":"1.6.0","description":"Free Windows and Linux Minecraft mod studio and launcher (1.12.2–26.4, Fabric, NeoForge, Forge): $0 offline visual studios, .jar mod editor, Mod Security Shield, World & Save Doctor, 1-click local servers, .slothsync co-op, and Sloth Director Mode.","url":"https://slothmod.com/","downloadUrl":"https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_x64-setup.exe","image":"https://slothmod.com/img/og.png","license":"https://github.com/DeusesPR/SlothMod/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 </script>
 <link rel="preload" href="fonts/pixelify-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/vt323-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -183,8 +183,17 @@ section{padding:52px 0;border-top:4px solid #000;position:relative}
 #hero-sloth.dance{animation:slothdance 1.7s ease-in-out 1}
 @keyframes slothdance{0%,100%{transform:none}15%{transform:translateY(-18px) rotate(-10deg)}35%{transform:translateY(-18px) rotate(10deg)}55%{transform:translateX(-8px) rotate(-8deg)}75%{transform:translateX(8px) rotate(8deg)}90%{transform:scale(1.1,.92)}}
 .hero h1{font-size:clamp(2.35rem,6vw,3.9rem);color:var(--emerald-glow);text-shadow:4px 4px 0 #17380d,7px 7px 0 #000;letter-spacing:.03em}
-.hero-sub{max-width:740px;margin:0;color:var(--ink);font-size:clamp(1.02rem,1.9vw,1.18rem);text-shadow:1px 1px 0 #000}
+.hero-sub{max-width:780px;margin:0;color:var(--ink);font-size:clamp(1.02rem,1.9vw,1.16rem);text-shadow:1px 1px 0 #000}
 .hero-sub strong{color:var(--gold)}
+.hero-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:2px}
+.hero-pill{
+  display:inline-flex;align-items:center;gap:6px;padding:3px 9px;
+  background:#151923;color:var(--dim);border:2px solid #000;
+  box-shadow:inset 1px 1px 0 #373f54,inset -1px -1px 0 #090b10;
+  font:700 .78rem/1.2 var(--px);text-decoration:none;
+}
+.hero-pill b{color:var(--emerald-glow)}
+.hero-pill:hover{background:#1f2534;color:#fff}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:4px}
 @media (max-width:560px){.cta-row .btn{width:100%;max-width:340px}}
 
@@ -326,25 +335,54 @@ section{padding:52px 0;border-top:4px solid #000;position:relative}
 .steps-list b{display:block;font:700 1.02rem var(--px);color:var(--ink);margin-bottom:2px}
 .steps-list span{display:block;font-size:.9rem;color:var(--dim);line-height:1.45}
 
-/* Section 3: Interactive 6-Tab Studio Switcher */
+/* Section 3: Interactive 8-Tab Studio, Launcher & Director Switcher */
 .studio-tabs{
-  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-bottom:-3px;position:relative;z-index:2;
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:8px;position:relative;z-index:2;
 }
-@media (max-width:860px){.studio-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:480px){.studio-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.studio-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .studio-tab{
-  display:flex;align-items:center;justify-content:center;gap:7px;padding:10px 8px;
+  display:flex;align-items:center;justify-content:center;gap:7px;padding:10px 10px;
   background:#1c202b;color:var(--dim);border:3px solid #000;
   box-shadow:inset 2px 2px 0 #353d52,inset -2px -2px 0 #0c0e13;
   font:700 .86rem/1.15 var(--px);cursor:pointer;text-align:left;min-width:0;
 }
 .studio-tab img{width:20px;height:20px;flex:0 0 auto}
 .studio-tab span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.studio-tab .tab-new{
+  background:var(--emerald);color:#fff;border:2px solid #000;padding:1px 5px;
+  font:700 .66rem/1.1 var(--px);font-style:normal;flex:0 0 auto;text-shadow:1px 1px 0 #000;
+}
+@media (max-width:520px){
+  .studio-tab{padding:9px 6px;gap:5px;font-size:.78rem}
+  .studio-tab img{width:18px;height:18px}
+  .studio-tab .tab-new{display:none}
+}
 .studio-tab:hover{background:#252b3a;color:#fff}
 .studio-tab[aria-selected=true]{
-  background:var(--surface-2);color:var(--gold);border-bottom-color:var(--surface-2);
-  box-shadow:inset 2px 2px 0 var(--emerald-glow),inset -2px 0 0 #163a11;
+  background:#223522;color:var(--gold);
+  box-shadow:inset 2px 2px 0 var(--emerald-glow),inset -2px -2px 0 #163a11;
 }
+.v15-subhead{
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;
+  margin:22px 0 12px;
+}
+.v15-subhead h3{font-size:1.18rem;color:var(--gold);text-shadow:2px 2px 0 #000}
+.v15-subhead span{font:400 .86rem var(--px);color:var(--dim)}
+.v15-gallery{
+  display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;margin:0;padding:0;
+}
+@media (max-width:760px){.v15-gallery{grid-template-columns:1fr}}
+.v15-gallery figure{
+  margin:0;background:var(--surface);border:3px solid #000;cursor:zoom-in;overflow:hidden;
+  box-shadow:inset 2px 2px 0 var(--bevel-hi),inset -2px -2px 0 var(--bevel-lo),5px 5px 0 rgba(0,0,0,.48);
+  display:flex;flex-direction:column;height:100%;
+}
+.v15-gallery .m-img{background:#0b0d12;border-bottom:3px solid #000;overflow:hidden;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center}
+.v15-gallery img{display:block;width:100%;height:100%;object-fit:cover}
+.v15-gallery figcaption{padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+.v15-gallery .v15-cap-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font:700 .94rem/1.3 var(--px);color:var(--ink)}
+.v15-gallery .v15-cap-top span{color:var(--gold);font-size:.75rem;flex:0 0 auto}
+.v15-gallery .v15-cap-note{font-size:.86rem;color:var(--dim);line-height:1.42}
 .studio-stage{
   background:var(--surface-2);border:3px solid #000;padding:16px;
   box-shadow:inset 2px 2px 0 var(--bevel-hi),inset -2px -2px 0 var(--bevel-lo),6px 6px 0 rgba(0,0,0,.5);
@@ -592,13 +630,13 @@ footer .legal{font-size:.82rem;color:var(--muted)}
     <a class="slot-nav" href="#trust"><i class="n">6</i><img src="img/ico-shield.png" width="20" height="20" alt="">FAQ</a>
     <span class="sp"></span>
     <button class="slot-nav snd" id="snd" type="button" aria-pressed="false" aria-label="Toggle sound effects"><i class="n" id="snd-n">off</i><img src="img/ico-note.png" width="20" height="20" alt="">Sound</button>
-    <a class="slot-nav get" id="nav-dl" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.5.0_x64-setup.exe" rel="noopener"><img src="img/ico-chest.png" width="20" height="20" alt="">Download</a>
+    <a class="slot-nav get" id="nav-dl" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_x64-setup.exe" rel="noopener"><img src="img/ico-chest.png" width="20" height="20" alt="">Download</a>
   </nav>
   <span class="scroll-cue" aria-hidden="true">&rsaquo;</span>
 </div>
 
 <div class="ribbon">
-  <b>SlothMod v1.5.0</b> &middot; Free for Windows 10/11 &amp; Linux (Steam Deck) &middot; <span>$0 Offline Visual Studios + Optional AI</span> &middot; Fabric &middot; NeoForge &middot; Forge
+  <b>SlothMod v1.6.0</b> &middot; Free for Windows 10/11 &amp; Linux (Steam Deck) &middot; <span>MC 1.12.2&ndash;26.4</span> &middot; $0 Visual Studios &middot; Security Shield &middot; Local Servers &middot; Director Mode
 </div>
 
 <main id="main">
@@ -610,10 +648,16 @@ footer .legal{font-size:.82rem;color:var(--muted)}
         <img id="hero-sloth" class="sloth" src="img/sloth.png" width="64" height="64" alt="SlothMod pixel mascot" title="Click the sloth for a surprise!">
         <h1>SLOTHMOD</h1>
       </div>
-      <p class="hero-sub">Edit any <code>.jar</code> mod, build new mods in <strong>six $0 visual studios</strong> or plain English, and launch modpacks right inside SlothMod.</p>
+      <p class="hero-sub">Build mods in <strong>$0 visual studios</strong> or edit any <code>.jar</code>, run modpacks safely with the <strong>Direct Launcher &amp; Security Shield</strong>, host <strong>1-click local servers</strong> with <code>.slothsync</code> co-op, and direct live sessions in <strong>Sloth Director Mode</strong>.</p>
+      <div class="hero-pills" aria-label="v1.5.0 highlights">
+        <a class="hero-pill" href="#studios"><b>$0</b> Visual Mod Studios</a>
+        <a class="hero-pill" href="#studios"><b>Shield</b> Direct Launcher + Malware Gate</a>
+        <a class="hero-pill" href="#studios"><b>Co-op</b> 1-Click Servers + .slothsync</a>
+        <a class="hero-pill" href="#studios"><b>Live DM</b> Sloth Director Mode</a>
+      </div>
       <div class="cta-row">
-        <a class="btn go" id="dl" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.5.0_x64-setup.exe" rel="noopener"><img src="img/ico-chest.png" width="20" height="20" alt="">Download for Windows (.exe)</a>
-        <a class="btn" id="dl-linux" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.5.0_amd64.AppImage" rel="noopener"><img src="img/ico-chest.png" width="20" height="20" alt="">Download for Linux (.AppImage)</a>
+        <a class="btn go" id="dl" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_x64-setup.exe" rel="noopener"><img src="img/ico-chest.png" width="20" height="20" alt="">Download for Windows (.exe)</a>
+        <a class="btn" id="dl-linux" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_amd64.AppImage" rel="noopener"><img src="img/ico-chest.png" width="20" height="20" alt="">Download for Linux (.AppImage)</a>
         <a class="btn" href="#trailer"><img src="img/ico-gem.png" width="20" height="20" alt="">Watch Software Trailer</a>
       </div>
       <details class="smart-help" id="winwarning">
@@ -625,7 +669,7 @@ footer .legal{font-size:.82rem;color:var(--muted)}
       <details class="smart-help" id="linuxhelp">
         <summary><span>On Linux or <b>Steam Deck</b>? Run <code>chmod +x SlothMod_*.AppImage</code> (or install <b>.deb</b> on Ubuntu/Debian)</span></summary>
         <div class="ans">
-          On <strong>Ubuntu, Debian, Linux Mint, or Pop!_OS</strong>, we recommend <a href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.5.0_amd64.deb" rel="noopener">SlothMod_1.5.0_amd64.deb</a> (<code>sudo apt install ./SlothMod_*_amd64.deb</code>). For any 64-bit Linux distro or <strong>Steam Deck (Desktop Mode)</strong>: right-click the <code>.AppImage</code> &rarr; <strong>Properties &rarr; Allow executing file as program</strong> (or run <code>chmod +x SlothMod_*.AppImage &amp;&amp; ./SlothMod_*.AppImage</code>). If Ubuntu 24.04+ shows a FUSE message launching the <code>.AppImage</code>, install the <code>.deb</code> package, run <code>./SlothMod_*.AppImage --appimage-extract-and-run</code>, or run <code>sudo apt install libfuse2t64</code>.
+          On <strong>Ubuntu, Debian, Linux Mint, or Pop!_OS</strong>, we recommend <a href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_amd64.deb" rel="noopener">SlothMod_1.6.0_amd64.deb</a> (<code>sudo apt install ./SlothMod_*_amd64.deb</code>). For any 64-bit Linux distro or <strong>Steam Deck (Desktop Mode)</strong>: right-click the <code>.AppImage</code> &rarr; <strong>Properties &rarr; Allow executing file as program</strong> (or run <code>chmod +x SlothMod_*.AppImage &amp;&amp; ./SlothMod_*.AppImage</code>). If Ubuntu 24.04+ shows a FUSE message launching the <code>.AppImage</code>, install the <code>.deb</code> package, run <code>./SlothMod_*.AppImage --appimage-extract-and-run</code>, or run <code>sudo apt install libfuse2t64</code>.
         </div>
       </details>
     </div>
@@ -707,8 +751,8 @@ footer .legal{font-size:.82rem;color:var(--muted)}
 
     <div class="trailer-grid">
       <div class="cinema plaque-oak">
-        <div class="cinema-screen" data-lightbox data-caption="SlothMod Software Trailer — six $0 visual studios, 60 FPS 3D voxel world sculpting, 3D architecture, NPC minds, colonies, 3D weapon sculpting, particle FX, visual Blueprints and live Minecraft 26.3 gameplay" tabindex="0" role="button" aria-label="Open trailer fullscreen">
-          <img id="trailer-media" class="shot" data-shot="software-trailer" src="img/v10/slothmod-trailer.webp" width="1280" height="720" loading="lazy" decoding="async" alt="SlothMod software trailer showcasing the launcher, 60 FPS 3D World Sculptor, Build Studio castles, Whole-Game &amp; Theme Studios, Brain &amp; Colony Studios, 3D Sculpt &amp; FX, visual Blueprints and custom mods in Minecraft 26.3.">
+        <div class="cinema-screen" data-lightbox data-caption="SlothMod Software Trailer — six $0 visual studios, 60 FPS 3D voxel world sculpting, 3D architecture, NPC minds, colonies, 3D weapon sculpting, particle FX, visual Blueprints and live Minecraft 26.4 gameplay" tabindex="0" role="button" aria-label="Open trailer fullscreen">
+          <img id="trailer-media" class="shot" data-shot="software-trailer" src="img/v10/slothmod-trailer.webp" width="1280" height="720" loading="lazy" decoding="async" alt="SlothMod software trailer showcasing the launcher, 60 FPS 3D World Sculptor, Build Studio castles, Whole-Game &amp; Theme Studios, Brain &amp; Colony Studios, 3D Sculpt &amp; FX, visual Blueprints and custom mods in Minecraft 26.4.">
           <canvas id="trailer-freeze" hidden aria-hidden="true"></canvas>
           <span class="zoom-pill">Click to Zoom</span>
         </div>
@@ -717,14 +761,14 @@ footer .legal{font-size:.82rem;color:var(--muted)}
             <button class="arena-btn" id="trailer-pause" type="button" aria-pressed="false">Pause Frame</button>
             <button class="arena-btn" id="trailer-replay" type="button">Replay Trailer</button>
           </div>
-          <span style="font:400 .8rem var(--px);color:var(--muted)">Recorded inside SlothMod + Minecraft 26.3</span>
+          <span style="font:400 .8rem var(--px);color:var(--muted)">Recorded inside SlothMod &middot; Supports Minecraft 1.12.2&ndash;26.4</span>
         </div>
         <div class="chapters" role="group" aria-label="Trailer scenes">
           <button class="chapter-pill" type="button" aria-pressed="true" data-note="Launch straight into six $0 offline visual studios or describe any mod idea in plain English.">1. Launcher &amp; $0 Studios</button>
           <button class="chapter-pill" type="button" aria-pressed="false" data-note="Fly over 1:1 stepped-voxel worlds, sculpt mountains &amp; forests at 60 FPS, and move buildings in .mca saves.">2. 3D World Sculptor</button>
           <button class="chapter-pill" type="button" aria-pressed="false" data-note="Compose castles, Gothic &amp; Solarpunk facades, sketches and 16 furnished room types in 3D.">3. Build Studio</button>
           <button class="chapter-pill" type="button" aria-pressed="false" data-note="Remix 8 whole-game overhauls, 12 NPC starter minds with 24h simulation, living Colonies and mod-wide Themes.">4. Game, Brain &amp; Colonies</button>
-          <button class="chapter-pill" type="button" aria-pressed="false" data-note="Sculpt 3D weapons box-by-box, design 60 FPS particle FX, wire visual Blueprints and play live in Minecraft 26.3.">5. 3D Sculpt, FX &amp; Play</button>
+          <button class="chapter-pill" type="button" aria-pressed="false" data-note="Sculpt 3D weapons box-by-box, design 60 FPS particle FX, wire visual Blueprints and play live in Minecraft 26.4.">5. 3D Sculpt, FX &amp; Play</button>
         </div>
         <p class="chapter-note" id="trailer-chapter-note">Launch straight into six $0 offline visual studios or describe any mod idea in plain English.</p>
       </div>
@@ -738,20 +782,20 @@ footer .legal{font-size:.82rem;color:var(--muted)}
         <ol class="steps-list">
           <li><b>Drop a .jar, Open a Studio, or Describe It</b><span>Tweak any existing <code>.jar</code> mod, open six <code>$0</code> visual studios offline, or type an idea in plain English.</span></li>
           <li><b>Sculpt, Paint &amp; Tune Visually</b><span>Pick art variants, sculpt and paint 3D models, or adjust recipes, loot, brains, and worlds in a few clicks.</span></li>
-          <li><b>Play Right Inside SlothMod</b><span>Test in Minecraft before keeping changes, check modpack health, and launch straight from SlothMod.</span></li>
+          <li><b>Play, Host &amp; Direct Inside SlothMod</b><span>Launch profiles directly behind the Mod Security Shield, host 1-click local servers with <code>.slothsync</code> co-op, or run live encounters in Director Mode.</span></li>
         </ol>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ==================== 3. INTERACTIVE 6-TAB STUDIO SWITCHER ==================== -->
+<!-- ==================== 3. INTERACTIVE 8-TAB STUDIO, LAUNCHER & DIRECTOR SWITCHER ==================== -->
 <section id="studios" class="bg-oak">
   <div class="wrap">
-    <h2>Six Visual Studios Built In</h2>
-    <p class="lede">Every studio runs <strong>offline at $0 AI cost</strong>, or pairs with AI whenever you want a head start. Click any tab or zoom any screenshot.</p>
+    <h2>Visual Studios, Launcher &amp; Director Mode</h2>
+    <p class="lede">Six <strong>$0 offline modding studios</strong> plus the v1.5 <strong>Direct Launcher, Security Shield &amp; live Director Mode</strong> in one desktop app. Click any tab or zoom any screenshot.</p>
 
-    <div class="studio-tabs" role="tablist" aria-label="SlothMod visual studios">
+    <div class="studio-tabs" role="tablist" aria-label="SlothMod studios, launcher and director mode">
       <button class="studio-tab" type="button" role="tab" id="tab-world" aria-selected="true" aria-controls="studio-panel" tabindex="0"
         data-studio="world" data-shot="world-sculptor" data-src="img/v10/world-studio-3d-sculptor.png"
         data-badge="$0 Offline · 60 FPS 3D"
@@ -799,11 +843,29 @@ footer .legal{font-size:.82rem;color:var(--muted)}
 
       <button class="studio-tab" type="button" role="tab" id="tab-ai" aria-selected="false" aria-controls="studio-panel" tabindex="-1"
         data-studio="ai" data-shot="ai-blueprints" data-src="img/v10/workshop-blueprints.png"
-        data-badge="AI + .jar + Launcher"
-        data-title="AI, .jar Tweaks &amp; Modpacks"
+        data-badge="AI + .jar + Pack Bridge"
+        data-title="AI, .jar Tweaks &amp; Blueprints"
         data-alt="SlothMod Workshop showing visual Blueprint event nodes, Studio tabs, project file tree and AI Builder chat panel with Build and Launch Minecraft controls."
-        data-bullets="Plan mods in plain English with approve-first plans, 3-variant Art Picker, and automatic build repair.||Tweak any .jar mod (1.12.2–26.3), wire visual Blueprints, or edit raw Java in Code mode.||Check Pack Health, install Modrinth mods &amp; .mrpack packs, and hit Play in the built-in launcher.">
+        data-bullets="Plan mods in plain English with approve-first plans, 3-variant Art Picker, and automatic build repair.||Tweak any .jar mod (1.12.2–26.4), wire visual Blueprints, or edit raw Java in Code mode.||Autocomplete installed modpack IDs to build $0 cross-mod compatibility datapacks and publish to Modrinth.">
         <img src="img/ico-book.png" width="20" height="20" alt=""><span>AI &amp; Blueprints</span>
+      </button>
+
+      <button class="studio-tab" type="button" role="tab" id="tab-launcher" aria-selected="false" aria-controls="studio-panel" tabindex="-1"
+        data-studio="launcher" data-shot="launcher-security-shield" data-src="img/v15/security-shield.png"
+        data-badge="New in v1.5 · Launcher &amp; Safety"
+        data-title="Launcher &amp; Security Shield"
+        data-alt="SlothMod Direct Launcher showing Horizon SMP profile with Direct Play Ready, 2 Microsoft accounts, Pack compatibility panel, unused library cleaner, and More tools menu listing Live Game Console, 50/50 Crash Bisector, Keybind Conflict Resolver, Worlds &amp; Save Doctor, and Local Dedicated Server."
+        data-bullets="Launch Vanilla, Fabric, Quilt, NeoForge &amp; Forge directly with multi-account switching, Live Game Console, and Smart JVM/GC presets.||Pure-Rust Bytecode Malware Scanner and SHA-512 integrity pre-launch gate catch credential stealers and silent JAR tampering before Minecraft starts.||Deduplicate modpacks via read-only SHA-512 hardlink CAS, fix corrupted saves &amp; keybind clashes offline, and pinpoint crashes with the 50/50 Crash Bisector.">
+        <img src="img/ico-shield.png" width="20" height="20" alt=""><span>Launcher &amp; Shield</span><i class="tab-new">v1.5</i>
+      </button>
+
+      <button class="studio-tab" type="button" role="tab" id="tab-director" aria-selected="false" aria-controls="studio-panel" tabindex="-1"
+        data-studio="director" data-shot="director-mode-coop" data-src="img/v15/director-mode.png"
+        data-badge="New in v1.5 · Live DM Cockpit &amp; Co-op"
+        data-title="Director Mode &amp; Co-op"
+        data-alt="Sloth Director Mode live multiplayer DM cockpit connected over loopback RCON showing real-time Party Radar with BuilderAlex and RedstoneSam, Boss &amp; Mob Palette spawning Ashlord Malakor, Live Session Timeline, 1-click Undo, and $0 Bake Session datapack export."
+        data-bullets="Direct live multiplayer encounters over loopback RCON with real-time Party Radar, custom bossbars, NPC dialogue puppeteering, and atmosphere cues.||Drop reversible set-piece structures with 1-click Undo and bake your whole session into a standalone $0 Minecraft datapack.||Host 1-click Local Dedicated Servers (auto-stripping client-only mods) and share signed .slothsync co-op bundles that keep friends' personal keybinds and shaders intact.">
+        <img src="img/ico-gem.png" width="20" height="20" alt=""><span>Director &amp; Co-op</span><i class="tab-new">v1.5</i>
       </button>
     </div>
 
@@ -822,6 +884,74 @@ footer .legal{font-size:.82rem;color:var(--muted)}
         </ul>
       </div>
     </div>
+
+    <div class="v15-subhead">
+      <h3>New in v1.6</h3>
+      <span>Real 1440&times;900 captures &middot; click any panel to inspect full size</span>
+    </div>
+    <ul class="v15-gallery">
+      <li>
+        <figure data-lightbox data-caption="Rideable 3D Vehicles &amp; Guided Creator — hollow sit-in helicopters, supercars, translucent glass canopies, cockpit HUDs, flying 6-rocket salvos, and Simple-first vehicle controls" tabindex="0" role="button">
+          <div class="m-img"><img class="shot" data-shot="v16-vehicle-v3" src="img/v16/vehicle-v3-creator.png" width="1440" height="900" loading="lazy" decoding="async" alt="SlothMod guided vehicle creator showing a hollow sit-in 3D helicopter with translucent glass canopy and Simple-first controls."></div>
+          <figcaption>
+            <div class="v15-cap-top">Rideable 3D Vehicles &amp; Guided Creator <span>Zoom +</span></div>
+            <div class="v15-cap-note">Hollow sit-in helicopters, supercars &amp; jets with translucent glass, live cockpit HUDs, flying 6-rocket salvos, and Simple-first controls.</div>
+          </figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure data-lightbox data-caption="$0 3D Shader Material Depth (Auto-LabPBR) — generates offline normal and specular depth maps into sloth_labpbr.zip for Iris and Oculus modpack shaders" tabindex="0" role="button">
+          <div class="m-img"><img class="shot" data-shot="v16-shaders-labpbr" src="img/v16/shaders-labpbr.png" width="1440" height="900" loading="lazy" decoding="async" alt="SlothMod Auto-LabPBR Shader Material Depth generator creating 3D normal and specular maps for modpack block and item textures at zero AI cost."></div>
+          <figcaption>
+            <div class="v15-cap-top">$0 3D Shader Material Depth <span>Zoom +</span></div>
+            <div class="v15-cap-note">Builds offline <code>_n</code> &amp; <code>_s</code> LabPBR maps (<code>sloth_labpbr.zip</code>) so Iris &amp; Oculus shaders light up any modpack in crisp 3D relief.</div>
+          </figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure data-lightbox data-caption="1-Click .slothsync Co-op Invites &amp; Host Bar — friends auto-create a matching verified profile from a zero-profile screen and launch straight into your server" tabindex="0" role="button">
+          <div class="m-img"><img class="shot" data-shot="v16-coop-host-sync" src="img/v16/coop-host-sync.png" width="1440" height="900" loading="lazy" decoding="async" alt="SlothMod Local Dedicated Server Co-op Host Bar and 1-click .slothsync friend invite screen with Launch and Join."></div>
+          <figcaption>
+            <div class="v15-cap-top">1-Click .slothsync Co-op &amp; Host Bar <span>Zoom +</span></div>
+            <div class="v15-cap-note">Friends drop a <code>.slothsync</code> invite to auto-create a verified profile and click <strong>Launch &amp; Join</strong>; hosts get 1-click <strong>Play &amp; Join</strong>.</div>
+          </figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure data-lightbox data-caption="Sloth Director Mode Custom Builds, Sky Undo &amp; Tripwires — drop .nbt, .schem, and .litematic builds with reversible Sky Undo and live Proximity Tripwires" tabindex="0" role="button">
+          <div class="m-img"><img class="shot" data-shot="v16-director-tripwires" src="img/v16/director-tripwires.png" width="1440" height="900" loading="lazy" decoding="async" alt="Sloth Director Mode cockpit showing custom .nbt, .schem, and .litematic build drops with reversible Sky Undo and live radar proximity tripwires."></div>
+          <figcaption>
+            <div class="v15-cap-top">Director Custom Builds &amp; Tripwires <span>Zoom +</span></div>
+            <div class="v15-cap-note">Drop custom <code>.nbt</code>, <code>.schem</code> &amp; <code>.litematic</code> builds with reversible <strong>Sky Undo</strong>, arm live Radar Tripwires, and bake to <code>$0</code> datapacks.</div>
+          </figcaption>
+        </figure>
+      </li>
+    </ul>
+
+    <div class="v15-subhead">
+      <h3>More New Tools in v1.5</h3>
+      <span>Real 1440&times;900 captures &middot; click either panel to inspect full size</span>
+    </div>
+    <ul class="v15-gallery">
+      <li>
+        <figure data-lightbox data-caption="World &amp; Save Doctor — diagnoses damaged level.dat headers and corrupted Anvil .mca regions with automatic backups and reversible .sloth-quarantine/ repair" tabindex="0" role="button">
+          <div class="m-img"><img class="shot" data-shot="v15-world-doctor" src="img/v15/world-doctor.png" width="1440" height="900" loading="lazy" decoding="async" alt="SlothMod Worlds and Save Doctor diagnosing a damaged level.dat and truncated DIM-1 Anvil region file with reversible Quarantine and Repair controls."></div>
+          <figcaption>
+            <div class="v15-cap-top">World &amp; Save Doctor + Security Shield <span>Zoom +</span></div>
+            <div class="v15-cap-note">Diagnoses damaged <code>level.dat</code> &amp; corrupted <code>.mca</code> chunks with automatic backups and reversible <code>.sloth-quarantine/</code> repair.</div>
+          </figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure data-lightbox data-caption="$0 Multi-Mod Compatibility Bridge — autocompletes installed modpack items, blocks, entities and tags to build local cross-mod datapacks with live JSON preview" tabindex="0" role="button">
+          <div class="m-img"><img class="shot" data-shot="v15-mod-bridge" src="img/v15/mod-bridge.png" width="1440" height="900" loading="lazy" decoding="async" alt="SlothMod Multi-Mod Compatibility Bridge combining Create, Farmer's Delight and Cobblemon items into a local $0 recipe datapack with live JSON preview."></div>
+          <figcaption>
+            <div class="v15-cap-top">$0 Multi-Mod Compatibility Bridge <span>Zoom +</span></div>
+            <div class="v15-cap-note">Scans every installed modpack item, block, entity, and tag to wire cross-mod recipe datapacks locally with zero AI cost.</div>
+          </figcaption>
+        </figure>
+      </li>
+    </ul>
   </div>
 </section>
 
@@ -861,20 +991,20 @@ footer .legal{font-size:.82rem;color:var(--muted)}
         </figure>
       </li>
       <li>
-        <figure data-lightbox data-caption="68,000-block Duskmere Gothic Cathedral with twin spires and flying buttresses built in Build Studio and rendered in Minecraft 26.3" tabindex="0" role="button">
-          <div class="m-img"><img class="shot" data-shot="ingame-cathedral" src="img/ingame/cathedral.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Gothic cathedral with twin carved spires, flying buttresses and dormers at golden sunset in Minecraft 26.3."></div>
+        <figure data-lightbox data-caption="68,000-block Duskmere Gothic Cathedral with twin spires and flying buttresses built in Build Studio and rendered in Minecraft 26.4" tabindex="0" role="button">
+          <div class="m-img"><img class="shot" data-shot="ingame-cathedral" src="img/ingame/cathedral.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Gothic cathedral with twin carved spires, flying buttresses and dormers at golden sunset in Minecraft 26.4."></div>
           <figcaption>Gothic Cathedral built in Build Studio <span>Zoom +</span></figcaption>
         </figure>
       </li>
       <li>
-        <figure data-lightbox data-caption="33,600-block Sunveil Solarpunk Enclave with stepped garden terraces, cherry trees and upper skybridges in Minecraft 26.3" tabindex="0" role="button">
-          <div class="m-img"><img class="shot" data-shot="ingame-solarpunk" src="img/ingame/solarpunk.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Solarpunk hillside enclave with botanical towers, cherry trees and glass skybridges at sunset in Minecraft 26.3."></div>
+        <figure data-lightbox data-caption="33,600-block Sunveil Solarpunk Enclave with stepped garden terraces, cherry trees and upper skybridges in Minecraft 26.4" tabindex="0" role="button">
+          <div class="m-img"><img class="shot" data-shot="ingame-solarpunk" src="img/ingame/solarpunk.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Solarpunk hillside enclave with botanical towers, cherry trees and glass skybridges at sunset in Minecraft 26.4."></div>
           <figcaption>Solarpunk Enclave with skybridges &amp; gardens <span>Zoom +</span></figcaption>
         </figure>
       </li>
       <li>
-        <figure data-lightbox data-caption="Custom alpine mountain pass sculpted in World Studio and generated live in Minecraft 26.3" tabindex="0" role="button">
-          <div class="m-img"><img class="shot" data-shot="ingame-mountains" src="img/ingame/mountains.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Jagged snow-dusted mountain peaks and forested valley generated by SlothMod World Studio in Minecraft 26.3."></div>
+        <figure data-lightbox data-caption="Custom alpine mountain pass sculpted in World Studio and generated live in Minecraft 26.4" tabindex="0" role="button">
+          <div class="m-img"><img class="shot" data-shot="ingame-mountains" src="img/ingame/mountains.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Jagged snow-dusted mountain peaks and forested valley generated by SlothMod World Studio in Minecraft 26.4."></div>
           <figcaption>Alpine mountain range from World Sculptor <span>Zoom +</span></figcaption>
         </figure>
       </li>
@@ -990,13 +1120,13 @@ footer .legal{font-size:.82rem;color:var(--muted)}
             <caption>Supported Minecraft Targets (Windows 10/11 &amp; Linux x86_64)</caption>
             <thead><tr><th scope="col">Minecraft</th><th scope="col">Fabric</th><th scope="col">NeoForge</th><th scope="col">Forge</th><th scope="col">Notes</th></tr></thead>
             <tbody>
-              <tr><th scope="row">26.4 / 26.3</th><td class="flag">Flagship</td><td class="flag">Flagship</td><td class="no">&mdash;</td><td>Every new studio, Director Mode, Security Shield &amp; world tool ships here first.</td></tr>
+              <tr><th scope="row">26.4</th><td class="flag">Flagship</td><td class="flag">Flagship</td><td class="no">&mdash;</td><td>Every new studio, Director Mode, Security Shield &amp; world tool ships here first.</td></tr>
               <tr><th scope="row">1.21.1</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="no">&mdash;</td><td>Supported with batch updates &amp; plain notes.</td></tr>
               <tr><th scope="row">1.20.1</th><td class="yes">Yes</td><td class="no">&mdash;</td><td class="yes">Yes</td><td>Supported with batch updates &amp; plain notes.</td></tr>
             </tbody>
           </table>
         </div>
-        <p style="margin:10px 0 0;font-size:.86rem;color:var(--muted)">Installs per-user (~4 GB free disk) on Windows 10/11 and Linux (Steam Deck ready) with Java &amp; build tools included. Tweaks third-party <code>.jar</code> mods (1.12.2&ndash;26.4), upgrades 26.1&ndash;26.3 projects in one click, and launches Vanilla, Fabric, Quilt, NeoForge &amp; Forge profiles.</p>
+        <p style="margin:10px 0 0;font-size:.86rem;color:var(--muted)">Installs per-user (~4 GB free disk) on Windows 10/11 and Linux (Steam Deck ready) with Java &amp; build tools included. Tweaks third-party <code>.jar</code> mods (1.12.2&ndash;26.4), upgrades earlier 26.x projects in one click, and launches Vanilla, Fabric, Quilt, NeoForge &amp; Forge profiles.</p>
       </div>
 
       <div class="plaque privacy-box">
@@ -1006,7 +1136,7 @@ footer .legal{font-size:.82rem;color:var(--muted)}
           <ul style="margin-top:8px">
             <li>API keys and optional Microsoft sign-in stay in Windows Credential Manager or your Linux OS keyring.</li>
             <li>Play directly in SlothMod or launch via the Official Minecraft Launcher.</li>
-            <li>Builds run in a sandbox copy with pre-build safety checks and Undo.</li>
+            <li>Mod Security Shield scans JAR bytecode &amp; SHA-512 hashes before launch, with automatic Java4Shell mitigation and reversible quarantine.</li>
             <li>Mods you create belong to you under the SlothMod Free Use Terms.</li>
           </ul>
         </div>
@@ -1025,12 +1155,12 @@ footer .legal{font-size:.82rem;color:var(--muted)}
         <span class="lock" aria-hidden="true"></span>
         <img src="img/ico-chest.png" width="44" height="44" alt="">
         <div class="cb">
-          <span class="ct">Release Chest &middot; SlothMod v1.5.0</span>
+          <span class="ct">Release Chest &middot; SlothMod v1.6.0</span>
           <span class="cv" id="chest-v">Windows 10/11 (.exe) &amp; Linux x86_64 (.AppImage / .deb)</span>
           <div class="c-actions">
-            <a class="btn go sm" id="chest-dl-win" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.5.0_x64-setup.exe" rel="noopener">Download for Windows (.exe)</a>
-            <a class="btn sm" id="chest-dl-linux" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.5.0_amd64.AppImage" rel="noopener">Download for Linux (.AppImage)</a>
-            <a class="btn sm" id="chest-dl-deb" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.5.0_amd64.deb" rel="noopener">.deb (Ubuntu/Debian)</a>
+            <a class="btn go sm" id="chest-dl-win" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_x64-setup.exe" rel="noopener">Download for Windows (.exe)</a>
+            <a class="btn sm" id="chest-dl-linux" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_amd64.AppImage" rel="noopener">Download for Linux (.AppImage)</a>
+            <a class="btn sm" id="chest-dl-deb" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_amd64.deb" rel="noopener">.deb (Ubuntu/Debian)</a>
             <a class="btn sm" href="https://github.com/DeusesPR/SlothMod/releases/latest" target="_blank" rel="noopener">All Releases</a>
           </div>
         </div>
@@ -1058,8 +1188,9 @@ footer .legal{font-size:.82rem;color:var(--muted)}
         <details class="faq-item"><summary>Is SlothMod really free &mdash; and do I own the mods I make?</summary><div class="ans"><p>Yes. SlothMod is free to download and use, and every mod you build is yours to share or monetize on Modrinth or anywhere else under the Free Use Terms.</p></div></details>
         <details class="faq-item"><summary>Do I need to know how to code or pay for AI?</summary><div class="ans"><p>No. Every visual studio and <code>.jar</code> Quick Tweak works offline at $0 AI cost. Optional AI supports free tiers, local models via LM Studio / Ollama, or your own key with spending caps, and <strong>Code</strong> mode is built in whenever you want Java.</p></div></details>
         <details class="faq-item" id="smartscreen"><summary>Why does Windows show a blue SmartScreen warning?</summary><div class="ans"><p>SlothMod is free and not paid-signed yet, so Windows SmartScreen can show "Windows protected your PC" on first install. Click <strong>More info</strong>, then <strong>Run anyway</strong> (only for installers from <strong>slothmod.com</strong> or <a href="https://github.com/DeusesPR/SlothMod/releases/latest" target="_blank" rel="noopener">GitHub Releases</a>).</p></div></details>
-        <details class="faq-item"><summary>How does SlothMod keep my PC and worlds safe?</summary><div class="ans"><p>Edits run in a sandbox copy with one-click Undo, builds are scanned before compiling, and imported <code>.mca</code> worlds always export to a clean copy instead of overwriting your save.</p></div></details>
-        <details class="faq-item"><summary>Which Minecraft versions and mod loaders are supported?</summary><div class="ans"><p>New mods compile for <strong>26.3</strong> (Fabric &amp; NeoForge, flagship), <strong>1.21.1</strong> (Fabric &amp; NeoForge), and <strong>1.20.1</strong> (Fabric &amp; Forge). You can also tweak third-party <code>.jar</code> mods across <strong>1.12.2&ndash;26.3</strong> and launch Vanilla, Fabric, Quilt, NeoForge, or Forge modpacks.</p></div></details>
+        <details class="faq-item"><summary>How does SlothMod keep my PC and worlds safe?</summary><div class="ans"><p>Edits run in a sandbox copy with one-click Undo, and builds are scanned before compiling. Before Minecraft starts, the Mod Security Shield checks JAR bytecode and SHA-512 baselines with reversible <code>.jar.disabled</code> quarantine, while World &amp; Save Doctor backs up saves and moves corrupted Anvil <code>.mca</code> regions into <code>.sloth-quarantine/</code> instead of deleting them.</p></div></details>
+        <details class="faq-item"><summary>How do Local Dedicated Servers, .slothsync co-op, and Director Mode work?</summary><div class="ans"><p>Click <strong>Local Dedicated Server</strong> on any profile to launch a local server that automatically strips client-only mods, exposes a <strong>Co-op Host</strong> bar with <strong>Play &amp; Join</strong>, and lets you share a signed <code>.slothsync</code> invite. Friends even with zero profiles can drop a <code>.slothsync</code> bundle to auto-create a matching Security-Shield-verified profile while keeping their own keybinds, shaders, and waypoints, then click <strong>Launch &amp; Join</strong>. Open <strong>Sloth Director Mode</strong> over loopback RCON (<code>127.0.0.1</code>) to track players on a live radar, arm proximity tripwires, spawn custom bosses, drop <code>.nbt</code>/<code>.schem</code>/<code>.litematic</code> builds with reversible <strong>Sky Undo</strong>, and bake the entire session into a <code>$0</code> datapack.</p></div></details>
+        <details class="faq-item"><summary>Which Minecraft versions and mod loaders are supported?</summary><div class="ans"><p>New mods compile for <strong>26.4</strong> (Fabric &amp; NeoForge, flagship), <strong>1.21.1</strong> (Fabric &amp; NeoForge), and <strong>1.20.1</strong> (Fabric &amp; Forge). You can also tweak third-party <code>.jar</code> mods across <strong>1.12.2&ndash;26.4</strong>, upgrade earlier 26.x projects in one click, and launch Vanilla, Fabric, Quilt, NeoForge, or Forge modpacks.</p></div></details>
         <details class="faq-item"><summary>What about privacy, accounts, and my API keys?</summary><div class="ans"><p>No SlothMod accounts, cookies, or tracking. API keys and optional Microsoft sign-in tokens stay in Windows Credential Manager or your Linux OS keyring (or launch via the Official Minecraft Launcher without signing in).</p></div></details>
         <details class="faq-item"><summary>Does it work on Linux, Steam Deck, or Mac &mdash; and how do I report a bug?</summary><div class="ans"><p><strong>Windows 10/11 &amp; Linux (x86_64) are officially supported!</strong> On Ubuntu, Debian, Linux Mint, or Pop!_OS we recommend the <code>.deb</code> package; for any other Linux distro or <strong>Steam Deck (Desktop Mode)</strong>, download the universal <code>.AppImage</code> (run <code>chmod +x SlothMod_*.AppImage</code>). If Ubuntu 24.04+ shows a FUSE message launching the <code>.AppImage</code>, install the <code>.deb</code> package, run <code>./SlothMod_*.AppImage --appimage-extract-and-run</code>, or run <code>sudo apt install libfuse2t64</code>. macOS is not officially supported yet. To report an issue, click <strong>? &rarr; Report a problem</strong> in the app (keys and PC usernames are hidden automatically), open a <a href="https://github.com/DeusesPR/SlothMod/issues/new?template=bug_report.yml" target="_blank" rel="noopener">bug report</a>, or share ideas in <a href="https://github.com/DeusesPR/SlothMod/discussions/new?category=ideas" target="_blank" rel="noopener">GitHub Discussions</a>.</p></div></details>
       </div>

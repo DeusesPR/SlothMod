@@ -2,6 +2,16 @@
 
 All notable changes to **SlothMod** are listed here ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/), [Semantic Versioning](https://semver.org/)).
 
+## 1.6.0 - 2026-12-13
+
+Rideable 3D vehicles with cockpit HUDs, 1-click `.slothsync` friend invites & Co-op Host Bar, `$0` 3D shader material depth, Director Mode custom builds with reversible Sky Undo & proximity tripwires, and smarter AI gameplay rule import.
+
+- **Rideable 3D Vehicles, Cockpit HUDs & Guided Creator:** Sit inside hollow human-scale helicopters, supercars, planes, jets, tanks, trucks, buses, and trains with translucent glass canopies, live altitude/speed/compass cockpit HUDs, flying 6-rocket salvos, synthesized turbine/V8/explosion audio, and a simpler step-by-step creator flow.
+- **1-Click `.slothsync` Friend Invites & Co-op Host Bar:** Friends starting with zero profiles can drop a `.slothsync` invite to create a matching profile, reuse cached mods, verify every JAR through Security Shield, and click **Launch & Join** in one step — while hosts get a live **Co-op Host** bar with **Play & Join** and scope badges inside **Local Dedicated Server**.
+- **`$0` 3D Shader Material Depth (Auto-LabPBR):** Generate normal and specular depth maps (`sloth_labpbr.zip`) offline for every block and item texture in your modpack so Iris and Oculus shaders render crisp 3D relief and metallic shine at `$0` AI cost.
+- **Sloth Director Mode Custom Builds, Sky Undo & Proximity Tripwires:** Drop your own `.nbt`, `.schem`, and `.litematic` builds live into co-op worlds with non-destructive **Sky Undo**, arm edge-triggered or one-shot **Radar Tripwires** on the live Party Radar, and bake the entire session (including tripwires) into a standalone `$0` datapack.
+- **Smarter Gameplay Rule Paste & Lighter Bundle:** Paste partial or tiny-model AI gameplay rule replies cleanly with automatic intent hints, plus faster Modpacks & Code Editor loading (`-71%` lighter library chunk).
+
 ## 1.5.0 - 2026-12-06
 
 Sloth Director Mode, 1-click Local Dedicated Servers, `.slothsync` Co-op Packs, Mod Security Shield, World & Save Doctor, `$0` Multi-Mod Compatibility Bridge, Minecraft `26.4` support, and `-90%` faster startup.
