@@ -2,6 +2,18 @@
 
 All notable changes to **SlothMod** are listed here ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/), [Semantic Versioning](https://semver.org/)).
 
+## 1.7.0 - 2026-12-24
+
+Describe any idea, however big, and the AI designs, builds, tests and repairs it with the studio's new tools. New mods are made for Minecraft 26.4.1, in one file for Fabric and NeoForge.
+
+- **One flow for every idea:** Type a wish into one open box. You get a concept you can edit, then the studio builds it, starts the real game, lets a robot player try what the mod promises, takes photos and repairs what looks or works wrong. Big wishes become a plan in chapters.
+- **The AI makes its own things:** Models, textures, animations, sounds, voices, effects, menus and worlds are designed for each mod instead of picked from a list. The AI is told about every tool the studio has and can look up how to use it.
+- **New building blocks:** Vehicles and machines, living towns and people, whole new worlds, storms and disasters, cameras, creatures that change in stages, changed vanilla items and creatures, falling ground and collapsing buildings.
+- **Creatures that think together:** Squads with orders, cover, flanking, scouting and courage. Creatures and machines that learn while you play.
+- **Gemini without a key:** Use the Google sign-in of the Antigravity command line program. Any other AI works as before, also free ones on your own PC.
+- **Good to know:** A larger mod can take 45 minutes or more with a fast, cheap AI. The robot player cannot check everything; the report says what does not work yet and what only you can check.
+- **Older versions:** Existing mods for 1.12.2 to 26.4 can still be opened, changed and moved to another version. The new tools are for 26.4.1.
+
 ## 1.6.0 - 2026-12-13
 
 Rideable 3D vehicles with cockpit HUDs, 1-click `.slothsync` friend invites & Co-op Host Bar, `$0` 3D shader material depth, Director Mode custom builds with reversible Sky Undo & proximity tripwires, and smarter AI gameplay rule import.

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'">
 <title>SlothMod — Make Real Minecraft Mods Visually or with Plain English</title>
-<meta name="description" content="Free Windows &amp; Linux Minecraft mod studio and launcher: $0 visual studios, .jar mod editor, Mod Security Shield, 1-click local servers, .slothsync co-op, and live Director Mode.">
+<meta name="description" content="Free Windows &amp; Linux Minecraft mod studio: describe any idea and the AI designs, builds and tests it in the real game. $0 visual studios, .jar mod editor, Mod Security Shield, 1-click local servers, .slothsync co-op, and live Director Mode.">
 <meta name="theme-color" content="#14171f">
 <link rel="canonical" href="https://slothmod.com/">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SlothMod">
 <meta property="og:title" content="SlothMod — Make Real Minecraft Mods Visually or with Plain English">
-<meta property="og:description" content="Build mods in $0 visual studios or edit any .jar, launch safely with the Mod Security Shield, host 1-click local servers + .slothsync co-op, and run live sessions in Director Mode. Free for Windows &amp; Linux.">
+<meta property="og:description" content="Describe any idea and the AI builds and tests it in the real game, or work by hand in $0 visual studios. Edit any .jar, launch safely with the Mod Security Shield, host 1-click local servers + .slothsync co-op, and run live sessions in Director Mode. Free for Windows &amp; Linux.">
 <meta property="og:url" content="https://slothmod.com/">
 <meta property="og:image" content="https://slothmod.com/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -22,13 +22,13 @@
 <meta property="og:image:alt" content="SlothMod pixel sloth and title above a hotbar of pixel-art items made by the studio.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SlothMod — Make Real Minecraft Mods Visually or with Plain English">
-<meta name="twitter:description" content="Build mods in $0 visual studios, launch safely with Mod Security Shield, host 1-click local servers + .slothsync co-op, and run live Director Mode. Free for Windows &amp; Linux.">
+<meta name="twitter:description" content="Describe any idea and the AI builds and tests it, or use $0 visual studios. Launch safely with Mod Security Shield, host 1-click local servers + .slothsync co-op, and run live Director Mode. Free for Windows &amp; Linux.">
 <meta name="twitter:image" content="https://slothmod.com/img/og.png">
 <meta name="twitter:image:alt" content="SlothMod pixel sloth and title above a hotbar of pixel-art items made by the studio.">
 <meta property="og:locale" content="en_US">
 <meta name="color-scheme" content="dark">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SlothMod","applicationCategory":"GameApplication","applicationSubCategory":"Minecraft mod maker and mod manager","operatingSystem":"Windows 10, Windows 11, Linux (x86_64, Steam Deck)","softwareVersion":"1.6.0","description":"Free Windows and Linux Minecraft mod studio and launcher (1.12.2–26.4, Fabric, NeoForge, Forge): $0 offline visual studios, .jar mod editor, Mod Security Shield, World & Save Doctor, 1-click local servers, .slothsync co-op, and Sloth Director Mode.","url":"https://slothmod.com/","downloadUrl":"https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_x64-setup.exe","image":"https://slothmod.com/img/og.png","license":"https://github.com/DeusesPR/SlothMod/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SlothMod","applicationCategory":"GameApplication","applicationSubCategory":"Minecraft mod maker and mod manager","operatingSystem":"Windows 10, Windows 11, Linux (x86_64, Steam Deck)","softwareVersion":"1.7.0","description":"Free Windows and Linux Minecraft mod studio and launcher (1.12.2–26.4, Fabric, NeoForge, Forge): $0 offline visual studios, .jar mod editor, Mod Security Shield, World & Save Doctor, 1-click local servers, .slothsync co-op, and Sloth Director Mode.","url":"https://slothmod.com/","downloadUrl":"https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.0_x64-setup.exe","image":"https://slothmod.com/img/og.png","license":"https://github.com/DeusesPR/SlothMod/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 </script>
 <link rel="preload" href="fonts/pixelify-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/vt323-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -425,6 +425,7 @@ section{padding:52px 0;border-top:4px solid #000;position:relative}
   cursor:grab;touch-action:pan-y;image-rendering:auto;background:#4d78ba;border:3px solid #000;
 }
 .stage img.pic:active{cursor:grabbing}
+.stage img.pic{object-fit:contain;background:#1b202e}
 .stage .nm{font:700 1.05rem var(--px);color:var(--gold);margin:8px 0;text-shadow:2px 2px 0 #000;min-height:1.4em}
 .stage .note{margin:8px 0 0;font-size:.85rem;color:var(--muted)}
 .tabs{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding:4px 0 6px}
@@ -630,13 +631,13 @@ footer .legal{font-size:.82rem;color:var(--muted)}
     <a class="slot-nav" href="#trust"><i class="n">6</i><img src="img/ico-shield.png" width="20" height="20" alt="">FAQ</a>
     <span class="sp"></span>
     <button class="slot-nav snd" id="snd" type="button" aria-pressed="false" aria-label="Toggle sound effects"><i class="n" id="snd-n">off</i><img src="img/ico-note.png" width="20" height="20" alt="">Sound</button>
-    <a class="slot-nav get" id="nav-dl" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_x64-setup.exe" rel="noopener"><img src="img/ico-chest.png" width="20" height="20" alt="">Download</a>
+    <a class="slot-nav get" id="nav-dl" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.0_x64-setup.exe" rel="noopener"><img src="img/ico-chest.png" width="20" height="20" alt="">Download</a>
   </nav>
   <span class="scroll-cue" aria-hidden="true">&rsaquo;</span>
 </div>
 
 <div class="ribbon">
-  <b>SlothMod v1.6.0</b> &middot; Free for Windows 10/11 &amp; Linux (Steam Deck) &middot; <span>MC 1.12.2&ndash;26.4</span> &middot; $0 Visual Studios &middot; Security Shield &middot; Local Servers &middot; Director Mode
+  <b>SlothMod v1.7.0</b> &middot; Free for Windows 10/11 &amp; Linux (Steam Deck) &middot; <span>MC 1.12.2&ndash;26.4</span> &middot; Any idea, built &amp; tested &middot; $0 Visual Studios &middot; Security Shield &middot; Local Servers &middot; Director Mode
 </div>
 
 <main id="main">
@@ -648,7 +649,7 @@ footer .legal{font-size:.82rem;color:var(--muted)}
         <img id="hero-sloth" class="sloth" src="img/sloth.png" width="64" height="64" alt="SlothMod pixel mascot" title="Click the sloth for a surprise!">
         <h1>SLOTHMOD</h1>
       </div>
-      <p class="hero-sub">Build mods in <strong>$0 visual studios</strong> or edit any <code>.jar</code>, run modpacks safely with the <strong>Direct Launcher &amp; Security Shield</strong>, host <strong>1-click local servers</strong> with <code>.slothsync</code> co-op, and direct live sessions in <strong>Sloth Director Mode</strong>.</p>
+      <p class="hero-sub"><strong>Describe any idea</strong> and the AI designs, builds and tests a real mod, or work by hand in <strong>$0 visual studios</strong>. Edit any <code>.jar</code>, run modpacks safely with the <strong>Direct Launcher &amp; Security Shield</strong>, host <strong>1-click local servers</strong> with <code>.slothsync</code> co-op, and direct live sessions in <strong>Sloth Director Mode</strong>.</p>
       <div class="hero-pills" aria-label="v1.5.0 highlights">
         <a class="hero-pill" href="#studios"><b>$0</b> Visual Mod Studios</a>
         <a class="hero-pill" href="#studios"><b>Shield</b> Direct Launcher + Malware Gate</a>
@@ -656,8 +657,8 @@ footer .legal{font-size:.82rem;color:var(--muted)}
         <a class="hero-pill" href="#studios"><b>Live DM</b> Sloth Director Mode</a>
       </div>
       <div class="cta-row">
-        <a class="btn go" id="dl" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_x64-setup.exe" rel="noopener"><img src="img/ico-chest.png" width="20" height="20" alt="">Download for Windows (.exe)</a>
-        <a class="btn" id="dl-linux" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_amd64.AppImage" rel="noopener"><img src="img/ico-chest.png" width="20" height="20" alt="">Download for Linux (.AppImage)</a>
+        <a class="btn go" id="dl" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.0_x64-setup.exe" rel="noopener"><img src="img/ico-chest.png" width="20" height="20" alt="">Download for Windows (.exe)</a>
+        <a class="btn" id="dl-linux" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.0_amd64.AppImage" rel="noopener"><img src="img/ico-chest.png" width="20" height="20" alt="">Download for Linux (.AppImage)</a>
         <a class="btn" href="#trailer"><img src="img/ico-gem.png" width="20" height="20" alt="">Watch Software Trailer</a>
       </div>
       <details class="smart-help" id="winwarning">
@@ -669,7 +670,7 @@ footer .legal{font-size:.82rem;color:var(--muted)}
       <details class="smart-help" id="linuxhelp">
         <summary><span>On Linux or <b>Steam Deck</b>? Run <code>chmod +x SlothMod_*.AppImage</code> (or install <b>.deb</b> on Ubuntu/Debian)</span></summary>
         <div class="ans">
-          On <strong>Ubuntu, Debian, Linux Mint, or Pop!_OS</strong>, we recommend <a href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_amd64.deb" rel="noopener">SlothMod_1.6.0_amd64.deb</a> (<code>sudo apt install ./SlothMod_*_amd64.deb</code>). For any 64-bit Linux distro or <strong>Steam Deck (Desktop Mode)</strong>: right-click the <code>.AppImage</code> &rarr; <strong>Properties &rarr; Allow executing file as program</strong> (or run <code>chmod +x SlothMod_*.AppImage &amp;&amp; ./SlothMod_*.AppImage</code>). If Ubuntu 24.04+ shows a FUSE message launching the <code>.AppImage</code>, install the <code>.deb</code> package, run <code>./SlothMod_*.AppImage --appimage-extract-and-run</code>, or run <code>sudo apt install libfuse2t64</code>.
+          On <strong>Ubuntu, Debian, Linux Mint, or Pop!_OS</strong>, we recommend <a href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.0_amd64.deb" rel="noopener">SlothMod_1.7.0_amd64.deb</a> (<code>sudo apt install ./SlothMod_*_amd64.deb</code>). For any 64-bit Linux distro or <strong>Steam Deck (Desktop Mode)</strong>: right-click the <code>.AppImage</code> &rarr; <strong>Properties &rarr; Allow executing file as program</strong> (or run <code>chmod +x SlothMod_*.AppImage &amp;&amp; ./SlothMod_*.AppImage</code>). If Ubuntu 24.04+ shows a FUSE message launching the <code>.AppImage</code>, install the <code>.deb</code> package, run <code>./SlothMod_*.AppImage --appimage-extract-and-run</code>, or run <code>sudo apt install libfuse2t64</code>.
         </div>
       </details>
     </div>
@@ -780,7 +781,7 @@ footer .legal{font-size:.82rem;color:var(--muted)}
         </div>
 
         <ol class="steps-list">
-          <li><b>Drop a .jar, Open a Studio, or Describe It</b><span>Tweak any existing <code>.jar</code> mod, open six <code>$0</code> visual studios offline, or type an idea in plain English.</span></li>
+          <li><b>Describe It, Open a Studio, or Drop a .jar</b><span>Tweak any existing <code>.jar</code> mod, open six <code>$0</code> visual studios offline, or type an idea in plain English.</span></li>
           <li><b>Sculpt, Paint &amp; Tune Visually</b><span>Pick art variants, sculpt and paint 3D models, or adjust recipes, loot, brains, and worlds in a few clicks.</span></li>
           <li><b>Play, Host &amp; Direct Inside SlothMod</b><span>Launch profiles directly behind the Mod Security Shield, host 1-click local servers with <code>.slothsync</code> co-op, or run live encounters in Director Mode.</span></li>
         </ol>
@@ -793,7 +794,7 @@ footer .legal{font-size:.82rem;color:var(--muted)}
 <section id="studios" class="bg-oak">
   <div class="wrap">
     <h2>Visual Studios, Launcher &amp; Director Mode</h2>
-    <p class="lede">Six <strong>$0 offline modding studios</strong> plus the v1.5 <strong>Direct Launcher, Security Shield &amp; live Director Mode</strong> in one desktop app. Click any tab or zoom any screenshot.</p>
+    <p class="lede">Six <strong>$0 offline modding studios</strong> plus the <strong>Direct Launcher, Security Shield &amp; live Director Mode</strong> in one desktop app. Click any tab or zoom any screenshot.</p>
 
     <div class="studio-tabs" role="tablist" aria-label="SlothMod studios, launcher and director mode">
       <button class="studio-tab" type="button" role="tab" id="tab-world" aria-selected="true" aria-controls="studio-panel" tabindex="0"
@@ -852,20 +853,20 @@ footer .legal{font-size:.82rem;color:var(--muted)}
 
       <button class="studio-tab" type="button" role="tab" id="tab-launcher" aria-selected="false" aria-controls="studio-panel" tabindex="-1"
         data-studio="launcher" data-shot="launcher-security-shield" data-src="img/v15/security-shield.png"
-        data-badge="New in v1.5 · Launcher &amp; Safety"
+        data-badge="Launcher &amp; Safety"
         data-title="Launcher &amp; Security Shield"
         data-alt="SlothMod Direct Launcher showing Horizon SMP profile with Direct Play Ready, 2 Microsoft accounts, Pack compatibility panel, unused library cleaner, and More tools menu listing Live Game Console, 50/50 Crash Bisector, Keybind Conflict Resolver, Worlds &amp; Save Doctor, and Local Dedicated Server."
         data-bullets="Launch Vanilla, Fabric, Quilt, NeoForge &amp; Forge directly with multi-account switching, Live Game Console, and Smart JVM/GC presets.||Pure-Rust Bytecode Malware Scanner and SHA-512 integrity pre-launch gate catch credential stealers and silent JAR tampering before Minecraft starts.||Deduplicate modpacks via read-only SHA-512 hardlink CAS, fix corrupted saves &amp; keybind clashes offline, and pinpoint crashes with the 50/50 Crash Bisector.">
-        <img src="img/ico-shield.png" width="20" height="20" alt=""><span>Launcher &amp; Shield</span><i class="tab-new">v1.5</i>
+        <img src="img/ico-shield.png" width="20" height="20" alt=""><span>Launcher &amp; Shield</span>
       </button>
 
       <button class="studio-tab" type="button" role="tab" id="tab-director" aria-selected="false" aria-controls="studio-panel" tabindex="-1"
         data-studio="director" data-shot="director-mode-coop" data-src="img/v15/director-mode.png"
-        data-badge="New in v1.5 · Live DM Cockpit &amp; Co-op"
+        data-badge="Live DM Cockpit &amp; Co-op"
         data-title="Director Mode &amp; Co-op"
         data-alt="Sloth Director Mode live multiplayer DM cockpit connected over loopback RCON showing real-time Party Radar with BuilderAlex and RedstoneSam, Boss &amp; Mob Palette spawning Ashlord Malakor, Live Session Timeline, 1-click Undo, and $0 Bake Session datapack export."
         data-bullets="Direct live multiplayer encounters over loopback RCON with real-time Party Radar, custom bossbars, NPC dialogue puppeteering, and atmosphere cues.||Drop reversible set-piece structures with 1-click Undo and bake your whole session into a standalone $0 Minecraft datapack.||Host 1-click Local Dedicated Servers (auto-stripping client-only mods) and share signed .slothsync co-op bundles that keep friends' personal keybinds and shaders intact.">
-        <img src="img/ico-gem.png" width="20" height="20" alt=""><span>Director &amp; Co-op</span><i class="tab-new">v1.5</i>
+        <img src="img/ico-gem.png" width="20" height="20" alt=""><span>Director &amp; Co-op</span>
       </button>
     </div>
 
@@ -886,19 +887,53 @@ footer .legal{font-size:.82rem;color:var(--muted)}
     </div>
 
     <div class="v15-subhead">
-      <h3>New in v1.6</h3>
-      <span>Real 1440&times;900 captures &middot; click any panel to inspect full size</span>
+      <h3>New in v1.7</h3>
+      <span>Real captures from the studio and the game &middot; click any panel to zoom</span>
     </div>
     <ul class="v15-gallery">
       <li>
-        <figure data-lightbox data-caption="Rideable 3D Vehicles &amp; Guided Creator — hollow sit-in helicopters, supercars, translucent glass canopies, cockpit HUDs, flying 6-rocket salvos, and Simple-first vehicle controls" tabindex="0" role="button">
-          <div class="m-img"><img class="shot" data-shot="v16-vehicle-v3" src="img/v16/vehicle-v3-creator.png" width="1440" height="900" loading="lazy" decoding="async" alt="SlothMod guided vehicle creator showing a hollow sit-in 3D helicopter with translucent glass canopy and Simple-first controls."></div>
+        <figure data-lightbox data-caption="One box for any idea" tabindex="0" role="button">
+          <div class="m-img"><img class="shot" data-shot="v17-concept" src="img/v17/concept.webp" width="1440" height="864" loading="lazy" decoding="async" alt="SlothMod concept page for a squad battle mod, with the idea, how it works and eight things the mod must do."></div>
           <figcaption>
-            <div class="v15-cap-top">Rideable 3D Vehicles &amp; Guided Creator <span>Zoom +</span></div>
-            <div class="v15-cap-note">Hollow sit-in helicopters, supercars &amp; jets with translucent glass, live cockpit HUDs, flying 6-rocket salvos, and Simple-first controls.</div>
+            <div class="v15-cap-top">One box for any idea <span>Zoom +</span></div>
+            <div class="v15-cap-note">Type a wish, however big. You get a concept you can edit, with a list of what the mod must do. Big wishes become a plan in chapters.</div>
           </figcaption>
         </figure>
       </li>
+      <li>
+        <figure data-lightbox data-caption="Tested in the real game" tabindex="0" role="button">
+          <div class="m-img"><img class="shot" data-shot="v17-tested" src="img/v17/tested.webp" width="1440" height="864" loading="lazy" decoding="async" alt="SlothMod result page of a lantern mod with in-game photos and a list of promises, seven marked as working and one as not working yet."></div>
+          <figcaption>
+            <div class="v15-cap-top">Tested in the real game <span>Zoom +</span></div>
+            <div class="v15-cap-note">The studio starts Minecraft, a robot player tries the promises one by one, takes photos and repairs what fails. The report also says what does not work yet.</div>
+          </figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure data-lightbox data-caption="Its own models, every time" tabindex="0" role="button">
+          <div class="m-img"><img class="shot" data-shot="v17-sculptures" src="img/v17/sculptures.webp" width="1152" height="720" loading="lazy" decoding="async" alt="Eight sculpted models: a kraken, a storm heron, a mushroom golem, a stag, an anglerfish, a bone serpent, a beetle knight and an orrery."></div>
+          <figcaption>
+            <div class="v15-cap-top">Its own models, every time <span>Zoom +</span></div>
+            <div class="v15-cap-note">The AI sculpts creatures, tools and furniture for your idea, with textures, joints and movement, instead of picking from a list.</div>
+          </figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure data-lightbox data-caption="Creatures that think together" tabindex="0" role="button">
+          <div class="m-img"><img class="shot" data-shot="v17-squads" src="img/v17/soldier.webp" width="1024" height="576" loading="lazy" decoding="async" alt="A soldier in a blue coat and a black hat holding a rifle in Minecraft."></div>
+          <figcaption>
+            <div class="v15-cap-top">Creatures that think together <span>Zoom +</span></div>
+            <div class="v15-cap-note">Squads follow orders, use cover, scout and lose courage. Other creatures and machines learn while you play.</div>
+          </figcaption>
+        </figure>
+      </li>
+    </ul>
+
+    <div class="v15-subhead">
+      <h3>Launcher, Co-op &amp; Pack Tools</h3>
+      <span>Real 1440&times;900 captures &middot; click any panel to inspect full size</span>
+    </div>
+    <ul class="v15-gallery">
       <li>
         <figure data-lightbox data-caption="$0 3D Shader Material Depth (Auto-LabPBR) — generates offline normal and specular depth maps into sloth_labpbr.zip for Iris and Oculus modpack shaders" tabindex="0" role="button">
           <div class="m-img"><img class="shot" data-shot="v16-shaders-labpbr" src="img/v16/shaders-labpbr.png" width="1440" height="900" loading="lazy" decoding="async" alt="SlothMod Auto-LabPBR Shader Material Depth generator creating 3D normal and specular maps for modpack block and item textures at zero AI cost."></div>
@@ -926,13 +961,6 @@ footer .legal{font-size:.82rem;color:var(--muted)}
           </figcaption>
         </figure>
       </li>
-    </ul>
-
-    <div class="v15-subhead">
-      <h3>More New Tools in v1.5</h3>
-      <span>Real 1440&times;900 captures &middot; click either panel to inspect full size</span>
-    </div>
-    <ul class="v15-gallery">
       <li>
         <figure data-lightbox data-caption="World &amp; Save Doctor — diagnoses damaged level.dat headers and corrupted Anvil .mca regions with automatic backups and reversible .sloth-quarantine/ repair" tabindex="0" role="button">
           <div class="m-img"><img class="shot" data-shot="v15-world-doctor" src="img/v15/world-doctor.png" width="1440" height="900" loading="lazy" decoding="async" alt="SlothMod Worlds and Save Doctor diagnosing a damaged level.dat and truncated DIM-1 Anvil region file with reversible Quarantine and Repair controls."></div>
@@ -959,19 +987,19 @@ footer .legal{font-size:.82rem;color:var(--muted)}
 <section id="ingame" class="bg-deepslate">
   <div class="wrap">
     <h2>Real Mods, Played in Minecraft</h2>
-    <p class="lede">Every picture below is a real in-game screenshot from mods built with SlothMod &mdash; rideable dragons, Gothic cathedrals, Solarpunk cities, sculpted worlds and winged beasts.</p>
+    <p class="lede">Models made with SlothMod's sculpting tool, and real in-game screenshots of mods and buildings made with it.</p>
 
     <div class="turnwrap">
       <div id="turn" class="stage">
         <div class="tabs" role="group" aria-label="Pick a creature">
-          <button class="tab" type="button" data-who="ember" data-label="Ember dragon" aria-pressed="true">Ember dragon</button>
-          <button class="tab" type="button" data-who="frost" data-label="Frost wyrm" aria-pressed="false">Frost wyrm</button>
-          <button class="tab" type="button" data-who="obsidian" data-label="Obsidian dragon" aria-pressed="false">Obsidian dragon</button>
-          <button class="tab" type="button" data-who="storm" data-label="Storm wyrm" aria-pressed="false">Storm wyrm</button>
-          <button class="tab" type="button" data-who="swamp" data-label="Swamp drake" aria-pressed="false">Swamp drake</button>
-          <button class="tab" type="button" data-who="fairy" data-label="Butterfly fairy" aria-pressed="false">Butterfly fairy</button>
+          <button class="tab" type="button" data-who="kraken" data-label="Kraken" aria-pressed="true">Kraken</button>
+          <button class="tab" type="button" data-who="storm_heron" data-label="Storm heron" aria-pressed="false">Storm heron</button>
+          <button class="tab" type="button" data-who="bramble_stag" data-label="Bramble stag" aria-pressed="false">Bramble stag</button>
+          <button class="tab" type="button" data-who="mushroom_golem" data-label="Mushroom golem" aria-pressed="false">Mushroom golem</button>
+          <button class="tab" type="button" data-who="bone_serpent" data-label="Bone serpent" aria-pressed="false">Bone serpent</button>
+          <button class="tab" type="button" data-who="armoured_beetle_knight" data-label="Beetle knight" aria-pressed="false">Beetle knight</button>
         </div>
-        <img class="pic" src="img/turn/ember-three_quarter.webp" width="720" height="420" tabindex="0" loading="lazy" decoding="async" alt="Ember dragon in Minecraft, three-quarter view. A real in-game picture.">
+        <img class="pic" src="img/turn/kraken-three_quarter.webp" width="576" height="576" tabindex="0" decoding="async" loading="lazy" alt="Kraken, three-quarter view, made with the sculpting tool.">
         <p class="nm" data-cap aria-live="polite"></p>
         <div class="tabs" role="group" aria-label="Pick a side">
           <button class="tab" type="button" data-view="0" aria-pressed="false">Front</button>
@@ -979,15 +1007,15 @@ footer .legal{font-size:.82rem;color:var(--muted)}
           <button class="tab" type="button" data-view="2" aria-pressed="false">Side</button>
           <button class="tab" type="button" data-view="3" aria-pressed="false">Back</button>
         </div>
-        <p class="note">Real Minecraft screenshots from four sides &mdash; drag sideways or use arrow keys to turn.</p>
+        <p class="note">Pictures from the sculpting tool. The outline in the front view is a player, for size. Drag sideways or use the arrow keys to turn.</p>
       </div>
     </div>
 
     <ul class="mosaic">
       <li class="wide">
-        <figure data-lightbox data-caption="Five custom rideable dragons with distinct palettes and wing styles in Minecraft" tabindex="0" role="button">
-          <div class="m-img"><img class="shot" data-shot="ingame-dragons" src="img/ingame/dragons.webp" width="1600" height="249" loading="lazy" decoding="async" alt="Five custom dragons in a row in Minecraft: white, purple-black, green, golden and crimson."></div>
-          <figcaption>Five custom dragons, five looks <span>Zoom +</span></figcaption>
+        <figure data-lightbox data-caption="A walled market town from an RPG mod" tabindex="0" role="button" aria-label="Zoom: A walled market town from an RPG mod">
+          <div class="m-img"><img class="shot" data-shot="ingame-town" src="img/v17/town.webp" width="1024" height="576" loading="lazy" decoding="async" alt="A walled medieval market town with towers, timber houses, gardens and market stalls at dusk in Minecraft."></div>
+          <figcaption>A walled market town from an RPG mod <span>Zoom +</span></figcaption>
         </figure>
       </li>
       <li>
@@ -1009,9 +1037,21 @@ footer .legal{font-size:.82rem;color:var(--muted)}
         </figure>
       </li>
       <li>
-        <figure data-lightbox data-caption="Articulated leathery and feathered wings in Minecraft: green drake, winged wolf and winged stag" tabindex="0" role="button">
-          <div class="m-img"><img class="shot" data-shot="ingame-wings" src="img/ingame/wings.webp" width="1200" height="700" loading="lazy" decoding="async" alt="Three winged creatures in Minecraft from front, side and above: a green drake, a winged wolf and a winged stag."></div>
-          <figcaption>Leathery &amp; feathered wings: drake, wolf &amp; stag <span>Zoom +</span></figcaption>
+        <figure data-lightbox data-caption="A diving-bell crab from a deep sea mod" tabindex="0" role="button" aria-label="Zoom: A diving-bell crab from a deep sea mod">
+          <div class="m-img"><img class="shot" data-shot="ingame-crab" src="img/v17/crab.webp" width="1024" height="576" loading="lazy" decoding="async" alt="A brass diving bell with a round yellow window walking on six legs through a drowned night landscape in Minecraft."></div>
+          <figcaption>A diving-bell crab from a deep sea mod <span>Zoom +</span></figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure data-lightbox data-caption="A lantern that lures monsters" tabindex="0" role="button" aria-label="Zoom: A lantern that lures monsters">
+          <div class="m-img"><img class="shot" data-shot="ingame-lantern" src="img/v17/lantern.webp" width="1024" height="576" loading="lazy" decoding="async" alt="A copper and iron lantern with five bent ribs standing on grass at night in Minecraft."></div>
+          <figcaption>A lantern that lures monsters <span>Zoom +</span></figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure data-lightbox data-caption="A glowing jellyfish that swims through the night" tabindex="0" role="button" aria-label="Zoom: A glowing jellyfish that swims through the night">
+          <div class="m-img"><img class="shot" data-shot="ingame-jelly" src="img/v17/jelly.webp" width="1024" height="576" loading="lazy" decoding="async" alt="A blue glowing jellyfish floating in front of a red evening sky in Minecraft."></div>
+          <figcaption>A glowing jellyfish that swims through the night <span>Zoom +</span></figcaption>
         </figure>
       </li>
     </ul>
@@ -1021,52 +1061,50 @@ footer .legal{font-size:.82rem;color:var(--muted)}
 <!-- ==================== 5. 3D ITEM SPINNER, SOUNDS & ART VAULT ==================== -->
 <section id="showcase" class="bg-oak">
   <div class="wrap">
-    <h2>3D Sculpted Weapons, Art &amp; Synthesized Music</h2>
-    <p class="lede">Every multi-part 3D weapon, creature model, block texture and musical track below is generated natively by SlothMod &mdash; <strong>zero game assets copied, zero image generators required.</strong></p>
+    <h2>3D Sculpted Models &amp; Synthesized Music</h2>
+    <p class="lede">Every model, texture and musical track below was made inside SlothMod &mdash; <strong>zero game assets copied, zero image generators required.</strong></p>
 
     <div class="engine">
       <div id="item3d" class="stage" data-src="img/showcase/">
         <div class="tabs" role="group" aria-label="Art category">
-          <button class="tab" type="button" data-tab="weapons" aria-pressed="true">Blades &amp; Staves</button>
-          <button class="tab" type="button" data-tab="ranged" aria-pressed="false">3D Blasters &amp; Bows</button>
-          <button class="tab" type="button" data-tab="mobs" aria-pressed="false">Creatures &amp; Rides</button>
-          <button class="tab" type="button" data-tab="blocks" aria-pressed="false">Blocks &amp; Props</button>
+          <button class="tab" type="button" data-tab="mobs" aria-pressed="true">Creatures</button>
+          <button class="tab" type="button" data-tab="beasts" aria-pressed="false">Beasts</button>
+          <button class="tab" type="button" data-tab="weapons" aria-pressed="false">Tools &amp; Weapons</button>
+          <button class="tab" type="button" data-tab="blocks" aria-pressed="false">Furniture</button>
         </div>
         <canvas class="view" width="680" height="680" tabindex="0" role="img" aria-label="Spinning 3D weapon and creature models made by SlothMod."></canvas>
         <p class="nm" data-name aria-live="polite"></p>
         <div class="picks" role="group" aria-label="Choose a 3D model or prop">
-          <button class="slot" type="button" data-cat="weapons" data-kind="model3d" data-key="sunfire_greatsword" data-label="Sunfire Greatsword" aria-label="Sunfire Greatsword" aria-pressed="true"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="weapons" data-kind="model3d" data-key="astral_staff" data-label="Astral Crystal Staff" aria-label="Astral Crystal Staff" aria-pressed="false"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="weapons" data-kind="model3d" data-key="bloodmoon_katana" data-label="Bloodmoon Katana" aria-label="Bloodmoon Katana" aria-pressed="false"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="weapons" data-kind="model3d" data-key="dwarven_battleaxe" data-label="Dwarven Battleaxe" aria-label="Dwarven Battleaxe" aria-pressed="false"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="weapons" data-kind="model3d" data-key="soulreaper_scythe" data-label="Soulreaper Scythe" aria-label="Soulreaper Scythe" aria-pressed="false"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="weapons" data-kind="model3d" data-key="paladin_shield" data-label="Royal Kite Shield" aria-label="Royal Kite Shield" aria-pressed="false"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="ranged" data-kind="model3d" data-key="ion_raygun" data-label="Ion Plasma Blaster" aria-label="Ion Plasma Blaster" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="ranged" data-kind="model3d" data-key="marksman_sniper" data-label="3D Marksman Sniper" aria-label="3D Marksman Sniper" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="ranged" data-kind="model3d" data-key="heavy_minigun" data-label="6-Barrel Minigun" aria-label="6-Barrel Minigun" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="ranged" data-kind="model3d" data-key="gilded_revolver" data-label="Gilded Six-Shooter" aria-label="Gilded Six-Shooter" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="ranged" data-kind="model3d" data-key="recurve_bow" data-label="Hunter's Recurve Bow" aria-label="Hunter's Recurve Bow" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="ranged" data-kind="model3d" data-key="siege_crossbow" data-label="Loaded Siege Crossbow" aria-label="Loaded Siege Crossbow" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="ember_dragon" data-label="Ember Dragon" aria-label="Ember Dragon" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="iron_mech" data-label="Armored Mech Walker" aria-label="Armored Mech Walker" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="solar_phoenix" data-label="Solar Phoenix" aria-label="Solar Phoenix" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="runic_golem" data-label="Runic Crystal Golem" aria-label="Runic Crystal Golem" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="dire_wolf" data-label="Timber Dire Wolf" aria-label="Timber Dire Wolf" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="mobs" data-kind="mob" data-key="sky_biplane" data-label="Emerald Sky Biplane" aria-label="Emerald Sky Biplane" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="blocks" data-kind="prop" data-key="crystal_cluster" data-label="Glowing Crystal Cluster" aria-label="Glowing Crystal Cluster" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="blocks" data-kind="prop" data-key="lit_brazier" data-label="Lit Dragon Brazier" aria-label="Lit Dragon Brazier" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="blocks" data-kind="prop" data-key="royal_throne" data-label="Royal High-Back Throne" aria-label="Royal High-Back Throne" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="blocks" data-kind="prop" data-key="treasure_coffer" data-label="Open Treasure Coffer" aria-label="Open Treasure Coffer" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="blocks" data-kind="prop" data-key="altar_lectern" data-label="Sanctuary Codex Lectern" aria-label="Sanctuary Codex Lectern" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
-          <button class="slot" type="button" data-cat="blocks" data-kind="prop" data-key="globe_stand" data-label="Cartographer World Globe" aria-label="Cartographer World Globe" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="mobs" data-kind="sculpt" data-key="kraken" data-label="Kraken" aria-label="Kraken" aria-pressed="true"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="mobs" data-kind="sculpt" data-key="storm_heron" data-label="Storm Heron" aria-label="Storm Heron" aria-pressed="false"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="mobs" data-kind="sculpt" data-key="mushroom_golem" data-label="Mushroom Golem" aria-label="Mushroom Golem" aria-pressed="false"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="mobs" data-kind="sculpt" data-key="lantern_anglerfish" data-label="Lantern Anglerfish" aria-label="Lantern Anglerfish" aria-pressed="false"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="mobs" data-kind="sculpt" data-key="armoured_beetle_knight" data-label="Beetle Knight" aria-label="Beetle Knight" aria-pressed="false"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="mobs" data-kind="sculpt" data-key="clockwork_spider" data-label="Clockwork Spider" aria-label="Clockwork Spider" aria-pressed="false"><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="beasts" data-kind="sculpt" data-key="ice_dragon" data-label="Ice Dragon" aria-label="Ice Dragon" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="beasts" data-kind="sculpt" data-key="bone_serpent" data-label="Bone Serpent" aria-label="Bone Serpent" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="beasts" data-kind="sculpt" data-key="bramble_stag" data-label="Bramble Stag" aria-label="Bramble Stag" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="beasts" data-kind="sculpt" data-key="moon_moth" data-label="Moon Moth" aria-label="Moon Moth" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="weapons" data-kind="sculpt" data-key="ember_cleaver" data-label="Ember Cleaver" aria-label="Ember Cleaver" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="weapons" data-kind="sculpt" data-key="tide_staff" data-label="Tide Staff" aria-label="Tide Staff" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="weapons" data-kind="sculpt" data-key="puffer_grenade" data-label="Puffer Grenade" aria-label="Puffer Grenade" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="weapons" data-kind="sculpt" data-key="clinch_reel" data-label="Clinch Reel" aria-label="Clinch Reel" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="weapons" data-kind="sculpt" data-key="moth_lantern" data-label="Moth Lantern" aria-label="Moth Lantern" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="weapons" data-kind="sculpt" data-key="courier_drone" data-label="Courier Drone" aria-label="Courier Drone" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="blocks" data-kind="sculpt" data-key="moon_orrery" data-label="Moon Orrery" aria-label="Moon Orrery" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="blocks" data-kind="sculpt" data-key="dew_still" data-label="Dew Still" aria-label="Dew Still" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="blocks" data-kind="sculpt" data-key="tide_bell" data-label="Tide Bell" aria-label="Tide Bell" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="blocks" data-kind="sculpt" data-key="toad_stove" data-label="Toad Stove" aria-label="Toad Stove" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="blocks" data-kind="sculpt" data-key="carvers_stump" data-label="Carver's Stump" aria-label="Carver's Stump" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
+          <button class="slot" type="button" data-cat="blocks" data-kind="sculpt" data-key="seam_door" data-label="Seam Door" aria-label="Seam Door" aria-pressed="false" hidden><canvas width="72" height="72" aria-hidden="true"></canvas></button>
         </div>
         <button class="btn sm" type="button" data-spin>Stop spinning</button>
       </div>
 
       <div class="plaque" style="padding:20px">
-        <h3 class="sh">Multi-Part 3D Weapons &amp; Models</h3>
-        <p>SlothMod builds real multi-box 3D weapons, floating-crystal staves, 3D scopes, blasters, shields and creatures with full-bright glowing cores. <strong>Drag</strong> to spin, <strong>click</strong> or press <kbd>Enter</kbd> for the next model, or use <kbd>&larr;</kbd> <kbd>&rarr;</kbd> keys.</p>
-        <p>Inside SlothMod, pick from multiple generated variants or sculpt and repaint any 3D box live.</p>
+        <h3 class="sh">Sculpted Creatures, Tools &amp; Furniture</h3>
+        <p>The sculpting tool shapes creatures, tools and furniture from bent limbs, plates, feathers, shells and glowing parts, and paints them. <strong>Drag</strong> to spin, <strong>click</strong> or press <kbd>Enter</kbd> for the next model, or use <kbd>&larr;</kbd> <kbd>&rarr;</kbd> keys.</p>
+        <p>The AI uses the same tool to design new models for your idea, and you can repaint and change every part by hand.</p>
         <h3 class="sh" style="margin-top:20px">Synthesized Music Loops &amp; Layered SFX</h3>
         <p>Click to preview real procedural music themes and layered sound effects synthesized natively inside SlothMod:</p>
         <div class="sounds" role="group" aria-label="Synthesized music and sound samples">
@@ -1082,19 +1120,6 @@ footer .legal{font-size:.82rem;color:var(--muted)}
       </div>
     </div>
 
-    <details class="art-vault">
-      <summary>Open Full Engine Art Vault &mdash; 70+ Item Shapes &amp; 40 Block Textures</summary>
-      <div class="vault-body">
-        <figure>
-          <div class="vault-scroll"><img src="img/showcase/sheet-items.png" width="1792" height="832" loading="lazy" decoding="async" alt="Sheet of 70+ pixel-art item shapes: swords, tools, gems, food, armor, books, keys and firearms."></div>
-          <figcaption>70+ built-in item shapes &mdash; customize any material, palette and 3D detail.</figcaption>
-        </figure>
-        <figure>
-          <div class="vault-scroll"><img src="img/showcase/sheet-blocks.png" width="1456" height="592" loading="lazy" decoding="async" alt="Sheet of 40 seamless pixel-art block textures: stone, wood, logs, metals, ores, crystal, brick, lava, water and grass."></div>
-          <figcaption>40 seamless block materials with matching tops, sides and wood-set variants.</figcaption>
-        </figure>
-      </div>
-    </details>
   </div>
 </section>
 
@@ -1105,10 +1130,10 @@ footer .legal{font-size:.82rem;color:var(--muted)}
     <p class="lede">Everything you need to create, test and share mods — running locally on Windows and Linux with zero accounts, zero subscriptions, and full ownership of your creations.</p>
 
     <ul class="cap-grid">
-      <li class="cap-card"><span class="ic"><img src="img/ico-mob.png" width="30" height="30" alt=""></span><div><h3>Creatures, Dragons &amp; Bosses</h3><p>Rideable 8-element dragons, breakable-limb bosses, Capture Orbs, genetics and keyframe-animated mobs.</p></div></li>
+      <li class="cap-card"><span class="ic"><img src="img/ico-mob.png" width="30" height="30" alt=""></span><div><h3>Creatures &amp; Bosses</h3><p>Sculpted creatures with their own movement, squads that follow orders, bosses and pets that change in stages, and foes that learn how you fight.</p></div></li>
       <li class="cap-card"><span class="ic"><img src="img/ico-sword.png" width="30" height="30" alt=""></span><div><h3>Weapons, Armor &amp; 3D Paint</h3><p>3D sculpted blades, guns, spell wheels, parry/grapple/wall-run combat and live 3D texture painting.</p></div></li>
       <li class="cap-card"><span class="ic"><img src="img/ico-castle.png" width="30" height="30" alt=""></span><div><h3>Quests, Realms &amp; Campaigns</h3><p>Custom biomes, standing portals, multi-room dungeons, NPC dialogue cutscenes, moving ships and boss music.</p></div></li>
-      <li class="cap-card"><span class="ic"><img src="img/ico-chip.png" width="30" height="30" alt=""></span><div><h3>Any AI &mdash; or $0 Local &amp; Offline</h3><p>Create visually offline for $0, or plug in cloud AIs, free tiers, LM Studio or Ollama with spending caps.</p></div></li>
+      <li class="cap-card"><span class="ic"><img src="img/ico-chip.png" width="30" height="30" alt=""></span><div><h3>Any AI &mdash; or $0 Local &amp; Offline</h3><p>Create offline for $0, use a free local AI (LM Studio, Ollama), sign in with Google for Gemini without a key, or plug in any cloud AI with spending caps.</p></div></li>
       <li class="cap-card"><span class="ic"><img src="img/ico-shield.png" width="30" height="30" alt=""></span><div><h3>Security Shield, Servers &amp; Director Mode</h3><p>Bytecode malware scanner, World &amp; Keybind Doctors, 1-click local servers, <code>.slothsync</code> co-op packs, and live multiplayer <strong>Director Mode</strong>.</p></div></li>
       <li class="cap-card"><span class="ic"><img src="img/ico-chest.png" width="30" height="30" alt=""></span><div><h3>Edit .jar Mods &amp; Publish Yours</h3><p>Quick-tweak third-party <code>.jar</code> mods (1.12.2&ndash;26.4), build $0 cross-mod bridges, or publish on Modrinth with auto-staged galleries.</p></div></li>
     </ul>
@@ -1155,12 +1180,12 @@ footer .legal{font-size:.82rem;color:var(--muted)}
         <span class="lock" aria-hidden="true"></span>
         <img src="img/ico-chest.png" width="44" height="44" alt="">
         <div class="cb">
-          <span class="ct">Release Chest &middot; SlothMod v1.6.0</span>
+          <span class="ct">Release Chest &middot; SlothMod v1.7.0</span>
           <span class="cv" id="chest-v">Windows 10/11 (.exe) &amp; Linux x86_64 (.AppImage / .deb)</span>
           <div class="c-actions">
-            <a class="btn go sm" id="chest-dl-win" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_x64-setup.exe" rel="noopener">Download for Windows (.exe)</a>
-            <a class="btn sm" id="chest-dl-linux" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_amd64.AppImage" rel="noopener">Download for Linux (.AppImage)</a>
-            <a class="btn sm" id="chest-dl-deb" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.6.0_amd64.deb" rel="noopener">.deb (Ubuntu/Debian)</a>
+            <a class="btn go sm" id="chest-dl-win" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.0_x64-setup.exe" rel="noopener">Download for Windows (.exe)</a>
+            <a class="btn sm" id="chest-dl-linux" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.0_amd64.AppImage" rel="noopener">Download for Linux (.AppImage)</a>
+            <a class="btn sm" id="chest-dl-deb" href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.0_amd64.deb" rel="noopener">.deb (Ubuntu/Debian)</a>
             <a class="btn sm" href="https://github.com/DeusesPR/SlothMod/releases/latest" target="_blank" rel="noopener">All Releases</a>
           </div>
         </div>

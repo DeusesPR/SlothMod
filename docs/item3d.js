@@ -7,7 +7,7 @@ var box=document.getElementById('item3d');if(!box)return;
 var cv=box.querySelector('canvas.view'),ctx=cv&&cv.getContext&&cv.getContext('2d');if(!ctx)return;
 var btns=[].slice.call(box.querySelectorAll('.picks [data-key]')),tabs=[].slice.call(box.querySelectorAll('[data-tab]')),name=box.querySelector('[data-name]');
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-var S=cv.width,yaw=.56,pitch=.26,cur=0,mesh=null,spin=!reduce,drag=null,last=0,vis=true,data=null,atlas=null,skins={},m3dSkins={},propSkins={},started=false;
+var S=cv.width,yaw=.56,pitch=.26,cur=0,mesh=null,spin=!reduce,drag=null,last=0,vis=true,data=null,atlas=null,skins={},m3dSkins={},sculptSkins={},propSkins={},started=false;
 var LIGHT=[-.45,.75,.55];
 
 /* ---- pixels ---- */
@@ -138,6 +138,16 @@ function boxesToMesh(m,skin,turnAngle,pad){
     else if(b.rotation&&b.pivot)rotPartQuads(q,start,b.pivot,b.rotation)});
   var out=fin(q);out.r*=pad||1.08;out.turn=turnAngle||0;return out}
 
+/* A sculpture: every side of every box with its corner, its two edges and its place in the skin. */
+function sculptMesh(m,skin){
+  var q=[];
+  m.faces.forEach(function(f){
+    var u=f.slice(3,6),v=f.slice(6,9),n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]],l=Math.sqrt(n[0]*n[0]+n[1]*n[1]+n[2]*n[2]);
+    if(l<1e-4)return;
+    var w=f[11],h=f[12];
+    face(q,[n[0]/l,n[1]/l,n[2]/l],f.slice(0,3),u,v,w,h,1/w,1/h,pixels(skin,f[9],f[10],w,h),null,f[13],true)});
+  var out=fin(q);out.r*=1.04;out.turn=Math.PI;return out}
+
 /* ---- drawing (per-pixel orthographic Z-buffer; zero bleed-through on thin/layered 3D parts) ---- */
 var isLE=new Uint8Array(new Uint32Array([1]).buffer)[0]===1,bufs={};
 function getBuf(g,W){
@@ -192,6 +202,7 @@ function meshOf(b){
   var kind=b.getAttribute('data-kind'),key=b.getAttribute('data-key');
   if(b._mesh)return b._mesh;
   if(kind==='model3d'&&data.models3d&&data.models3d[key]&&m3dSkins[key])b._mesh=boxesToMesh(data.models3d[key],m3dSkins[key],0,1.06);
+  else if(kind==='sculpt'&&data.sculpts&&data.sculpts[key]&&sculptSkins[key])b._mesh=sculptMesh(data.sculpts[key],sculptSkins[key]);
   else if(kind==='prop'&&data.props&&data.props[key]&&propSkins[key])b._mesh=boxesToMesh(data.props[key],propSkins[key],Math.PI,1.06);
   else if(kind==='item'&&atlas&&data.items[key])b._mesh=itemMesh(cell(data.items[key]));
   else if(kind==='block'&&atlas&&data.blocks[key])b._mesh=blockMesh(data.blocks[key]);
@@ -201,7 +212,7 @@ function thumb(b){
   var c=b.querySelector('canvas');if(!c||b._thumb)return;var m=meshOf(b);if(!m)return;
   var g=c.getContext('2d'),kind=b.getAttribute('data-kind');
   if(kind==='item'&&atlas){var p=data.items[b.getAttribute('data-key')];g.imageSmoothingEnabled=false;g.clearRect(0,0,c.width,c.height);g.drawImage(atlas,p[0],p[1],16,16,0,0,c.width,c.height)}
-  else render(g,c.width,m,kind==='mob'?.72:kind==='prop'?.66:kind==='model3d'?.48:.75,kind==='model3d'?.22:kind==='prop'?.38:.34);
+  else render(g,c.width,m,kind==='mob'||kind==='sculpt'?.72:kind==='prop'?.66:kind==='model3d'?.48:.75,kind==='model3d'?.22:kind==='prop'?.38:.34);
   b._thumb=true}
 function ready(){btns.forEach(thumb);if(!mesh&&btns[cur]){mesh=meshOf(btns[cur]);if(mesh)loop()}}
 function img(src,cb){var im=new Image();im.onload=function(){cb(im)};im.src=src}
@@ -213,6 +224,7 @@ function load(){
     if(data.atlas)img(base+data.atlas,function(im){atlas=im;ready()});
     if(data.mobs)Object.keys(data.mobs).forEach(function(k){img(base+data.mobs[k].skin,function(im){skins[k]=im;ready()})});
     if(data.models3d)Object.keys(data.models3d).forEach(function(k){img(base+data.models3d[k].skin,function(im){m3dSkins[k]=im;ready()})});
+    if(data.sculpts)Object.keys(data.sculpts).forEach(function(k){img(base+data.sculpts[k].skin,function(im){sculptSkins[k]=im;ready()})});
     if(data.props)Object.keys(data.props).forEach(function(k){img(base+data.props[k].skin,function(im){propSkins[k]=im;ready()})})};
   x.send()}
 

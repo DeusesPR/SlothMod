@@ -229,7 +229,7 @@ function nextToast(){
 var SECS=[
   ['trailer','Cinema Mode','ico-gem.png'],
   ['studios','Master Crafter','ico-castle.png'],
-  ['ingame','Dragon Tamer','ico-mob.png'],
+  ['ingame','Creature Keeper','ico-mob.png'],
   ['showcase','Pixel Artist','ico-palette.png'],
   ['trust','Safety First','ico-shield.png']
 ];

@@ -1,4 +1,4 @@
-/* Creature viewer, no libraries: real in-game pictures of creatures from four sides (pictures, not 3D). */
+/* Creature viewer, no libraries: pictures of sculpted creatures from four sides (pictures, not 3D). */
 (function(){
 'use strict';
 var tb=document.getElementById('turn');
@@ -9,7 +9,7 @@ var V=['front','three_quarter','side','back'],VL=['Front','Three-quarter','Side'
 var who=names[0].getAttribute('data-who'),wl=names[0].getAttribute('data-label'),vi=1,cache={};
 function show(){
   var src='img/turn/'+who+'-'+V[vi]+'.webp';im.src=src;
-  im.alt=wl+' in Minecraft, '+VL[vi].toLowerCase()+' view. A real in-game picture.';
+  im.alt=wl+', '+VL[vi].toLowerCase()+' view, made with the sculpting tool.';
   if(cap)cap.textContent=wl+' · '+VL[vi]+' view';
   names.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-who')===who?'true':'false')});
   views.forEach(function(b){b.setAttribute('aria-pressed',+b.getAttribute('data-view')===vi?'true':'false')});
