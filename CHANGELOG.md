@@ -2,6 +2,14 @@
 
 All notable changes to **SlothMod** are listed here ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/), [Semantic Versioning](https://semver.org/)).
 
+## 1.7.1 - 2026-12-25
+
+Use the AI program you already have, without a key, and choose your AI in one simple place.
+
+- **Use the AI program you already have:** Claude Code, Codex, Gemini (Antigravity), Grok and OpenCode are found on your PC and connected with one click, no key needed. SlothMod starts the program and never sees your sign-in. OpenCode is new and little tested.
+- **Simpler AI settings:** Pick the AI, the model and how long it thinks from three lists. The models load by themselves.
+- **Fitting pictures:** Every adventure and idea card shows its own photo from the real game, or none. The last old models are gone from the ideas.
+
 ## 1.7.0 - 2026-12-24
 
 Describe any idea, however big, and the AI designs, builds, tests and repairs it with the studio's new tools. New mods are made for Minecraft 26.4.1, in one file for Fabric and NeoForge.

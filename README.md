@@ -6,7 +6,7 @@
 
 <a href="https://github.com/DeusesPR/SlothMod/releases/latest"><img src="docs/img/readme/btn-download.png" alt="Download for Windows" width="260"></a>
 
-<p><a href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.0_amd64.AppImage"><b>Download for Linux (.AppImage)</b></a> · <a href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.0_amd64.deb">.deb (Ubuntu/Debian)</a></p>
+<p><a href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.1_amd64.AppImage"><b>Download for Linux (.AppImage)</b></a> · <a href="https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.1_amd64.deb">.deb (Ubuntu/Debian)</a></p>
 
 [![Release](https://img.shields.io/github/v/release/DeusesPR/SlothMod?label=release&color=2e7d22)](https://github.com/DeusesPR/SlothMod/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/DeusesPR/SlothMod/total?color=2e7d22)](https://github.com/DeusesPR/SlothMod/releases)
@@ -46,9 +46,9 @@ Try the live interactive demo, 3D model spinner & synthesized music at **[slothm
 
 ## Quick start
 
-- **Install:** **Windows 10/11 (64-bit):** run [`SlothMod_1.7.0_x64-setup.exe`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.0_x64-setup.exe) *(if SmartScreen asks, click **More info -> Run anyway**)*. **Linux & Steam Deck (x86_64):** install [`SlothMod_1.7.0_amd64.deb`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.0_amd64.deb) (Ubuntu/Debian) or run [`SlothMod_1.7.0_amd64.AppImage`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.0_amd64.AppImage) (`chmod +x`) — Java sets up automatically.
+- **Install:** **Windows 10/11 (64-bit):** run [`SlothMod_1.7.1_x64-setup.exe`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.1_x64-setup.exe) *(if SmartScreen asks, click **More info -> Run anyway**)*. **Linux & Steam Deck (x86_64):** install [`SlothMod_1.7.1_amd64.deb`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.1_amd64.deb) (Ubuntu/Debian) or run [`SlothMod_1.7.1_amd64.AppImage`](https://github.com/DeusesPR/SlothMod/releases/latest/download/SlothMod_1.7.1_amd64.AppImage) (`chmod +x`) — Java sets up automatically.
 - **Minecraft:** New AI-built mods are for Java Edition `26.4.1`, in one file for `Fabric` and `NeoForge`. The visual studios also make mods for `1.21.1` & `1.20.1`, plus `.jar` tweaks & packs across `1.12.2`–`26.4`.
-- **Cost:** `$0` offline visual studios & free local AI (Ollama / LM Studio), Gemini through your Google sign-in (Antigravity CLI, no key), or your own cloud AI key.
+- **Cost:** `$0` offline visual studios & free local AI (Ollama / LM Studio), an AI program you already have on your PC (Claude Code, Codex, Gemini through Antigravity, Grok, or the little tested OpenCode, no key), or your own cloud AI key.
 
 <details>
 <summary><b>Quick FAQ</b></summary>
